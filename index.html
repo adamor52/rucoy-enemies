@@ -4,129 +4,236 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Enemy Watch – Rucoy Online</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0f1218;
-    --panel: #161b24;
-    --panel-2: #1c2330;
-    --line: #262e3d;
-    --text: #e6e9f0;
-    --muted: #8b95a8;
-    --accent: #e5533d;
-    --accent-2: #f2a65a;
-    --link: #7db4ff;
-    --good: #5fd08a;
+    --ink: #f3e6c4;
+    --muted: #b49b72;
+    --gold: #f0c050;
+    --gold-dark: #8a6a2b;
+    --wood: #2b1f14;
+    --wood-2: #352718;
+    --wood-dark: #130d08;
+    --black: #0a0604;
+    --red: #e4553b;
+    --green: #7be08a;
+    --blue: #8fd3ff;
+    --pixel: "Press Start 2P", "Courier New", monospace;
+    --body: "VT323", "Courier New", monospace;
   }
   * { box-sizing: border-box; }
-  html, body { margin: 0; height: 100%; }
+  img { image-rendering: pixelated; image-rendering: crisp-edges; }
+  html, body { margin: 0; }
   body {
-    background: var(--bg);
-    color: var(--text);
-    font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    display: flex;
     min-height: 100vh;
-  }
-  a { color: var(--link); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-
-  /* Side panel */
-  aside {
-    width: 240px;
-    flex: none;
-    background: var(--panel);
-    border-right: 1px solid var(--line);
-    padding: 24px 16px;
-    position: sticky;
-    top: 0;
-    height: 100vh;
     display: flex;
-    flex-direction: column;
-    gap: 4px;
+    font-family: var(--body);
+    font-size: 21px;
+    line-height: 1.25;
+    color: var(--ink);
+    background: #1a1511 url("assets/tiles/brick.png") repeat;
+    background-size: 128px 128px;
+    position: relative;
   }
-  .brand { font-weight: 800; font-size: 20px; letter-spacing: .3px; padding: 0 10px 18px; }
-  .brand span { color: var(--accent); }
-  .brand small { display: block; font-weight: 500; font-size: 12px; color: var(--muted); letter-spacing: 0; }
-  nav a {
-    display: block;
-    padding: 10px 12px;
-    border-radius: 8px;
-    color: var(--text);
-    border-left: 3px solid transparent;
+  body::before {            /* dark vignette over the bricks */
+    content: "";
+    position: fixed; inset: 0; z-index: 0; pointer-events: none;
+    background: radial-gradient(ellipse at 60% 20%, rgba(0,0,0,.25), rgba(0,0,0,.78));
   }
-  nav a:hover { background: var(--panel-2); text-decoration: none; }
-  nav a.active { background: var(--panel-2); border-left-color: var(--accent); font-weight: 600; }
-  nav .soon { color: var(--muted); cursor: default; display: flex; justify-content: space-between; align-items: center; }
-  nav .soon:hover { background: transparent; }
-  .tag { font-size: 11px; background: var(--line); color: var(--muted); padding: 2px 7px; border-radius: 99px; }
-  .side-foot { margin-top: auto; padding: 0 10px; font-size: 12px; color: var(--muted); }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { color: var(--gold); text-decoration: underline; }
 
-  /* Main */
-  main { flex: 1; min-width: 0; padding: 32px clamp(16px, 4vw, 48px) 60px; }
-  .view { display: none; max-width: 1100px; margin: 0 auto; }
+  /* pixel panel: black outline, gold bevel */
+  .panel {
+    background: var(--wood);
+    border: 4px solid var(--black);
+    box-shadow:
+      inset 0 0 0 3px var(--gold-dark),
+      inset 0 0 0 5px var(--black),
+      0 6px 0 rgba(0,0,0,.45);
+    padding: 22px 26px;
+    position: relative;
+  }
+
+  /* ---------- side panel ---------- */
+  aside {
+    position: sticky; top: 0; z-index: 2;
+    width: 260px; flex: none; height: 100vh;
+    padding: 18px 16px;
+    display: flex; flex-direction: column; gap: 14px;
+    background: rgba(19,13,8,.94);
+    border-right: 4px solid var(--black);
+    box-shadow: inset -3px 0 0 var(--gold-dark);
+  }
+  .logo { text-align: center; padding: 6px 0 4px; }
+  .logo .hero-sprite { height: 78px; display: flex; align-items: flex-end; justify-content: center; }
+  .logo h1 {
+    margin: 10px 0 0; font: 15px/1.5 var(--pixel); color: var(--gold);
+    text-shadow: 2px 2px 0 var(--black), 0 0 12px rgba(240,192,80,.35);
+  }
+  .logo small { display: block; font-size: 17px; color: var(--muted); margin-top: 2px; }
+
+  nav { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
+  .nav-btn {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 14px;
+    font: 11px/1.4 var(--pixel);
+    color: var(--ink);
+    background: var(--wood-2);
+    border: 3px solid var(--black);
+    box-shadow: inset 0 0 0 2px #5a4428, 0 4px 0 var(--black);
+    text-decoration: none;
+    transition: transform .06s;
+  }
+  .nav-btn img { height: 24px; width: auto; }
+  .nav-btn:hover { background: #46331d; color: var(--gold); text-decoration: none; transform: translateY(-1px); }
+  .nav-btn.active {
+    background: #5a3d1c; color: var(--gold);
+    box-shadow: inset 0 0 0 2px var(--gold), 0 4px 0 var(--black);
+  }
+  .nav-btn.soon { opacity: .55; cursor: not-allowed; }
+  .nav-btn.soon:hover { transform: none; background: var(--wood-2); color: var(--ink); }
+  .nav-btn .tag { margin-left: auto; font-size: 8px; background: var(--black); color: var(--muted); padding: 4px 6px; }
+  .side-foot { margin-top: auto; font-size: 17px; color: var(--muted); text-align: center; }
+  .side-foot b { color: var(--green); font-weight: normal; }
+
+  /* ---------- main ---------- */
+  main { position: relative; z-index: 1; flex: 1; min-width: 0; padding: 30px clamp(14px, 3.5vw, 44px) 40px; }
+  .view { display: none; max-width: 1120px; margin: 0 auto; }
   .view.active { display: block; }
-  h1 { margin: 0 0 6px; font-size: 28px; }
-  h2 { margin: 28px 0 8px; font-size: 18px; color: var(--accent-2); }
-  p, li { color: #c7cdd9; }
-  .lead { font-size: 17px; color: var(--text); }
-  .card {
-    background: var(--panel);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 18px 22px;
-    margin-top: 18px;
+  h2.title {
+    margin: 0 0 18px; font: 20px/1.4 var(--pixel); color: var(--gold);
+    text-shadow: 3px 3px 0 var(--black);
   }
-  .stats-row { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 18px; }
-  .stat { flex: 1 1 140px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
-  .stat b { display: block; font-size: 26px; color: var(--accent-2); }
-  .stat span { color: var(--muted); font-size: 13px; }
+  h3 {
+    margin: 0 0 10px; font: 12px/1.5 var(--pixel); color: var(--gold);
+    text-shadow: 2px 2px 0 var(--black);
+  }
+  p, li { color: var(--ink); }
+  .panel p { margin: 0 0 10px; }
+  .panel ul { margin: 0; padding-left: 22px; }
+  .panel li { margin: 6px 0; }
+  .panel li::marker { color: var(--gold); }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 22px; }
 
-  /* Player list */
-  .toolbar { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin: 16px 0; }
-  .toolbar input {
-    background: var(--panel);
-    border: 1px solid var(--line);
-    color: var(--text);
-    padding: 9px 14px;
-    border-radius: 8px;
-    width: min(320px, 100%);
-    font: inherit;
+  /* hero with walking monsters */
+  .hero { padding: 0; overflow: hidden; }
+  .hero-top { padding: 26px 28px 8px; }
+  .hero h2 { font-size: 26px; margin-bottom: 12px; }
+  .hero p.lead { font-size: 24px; max-width: 640px; color: var(--ink); }
+  .field {
+    position: relative; height: 150px; margin-top: 10px;
+    background: #3f8a3f url("assets/tiles/grass.png") repeat;
+    background-size: 52px 52px;
+    border-top: 4px solid var(--black);
   }
-  .toolbar input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-  .updated { color: var(--muted); font-size: 13px; }
-  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
-  table { width: 100%; border-collapse: collapse; min-width: 640px; }
-  th, td { padding: 10px 14px; text-align: left; white-space: nowrap; }
-  th { position: sticky; top: 0; background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .6px; border-bottom: 1px solid var(--line); }
-  td { border-bottom: 1px solid var(--line); }
-  tr:last-child td { border-bottom: 0; }
-  tbody tr:hover { background: rgba(255,255,255,.03); }
+  .field::after {            /* soft grass-to-wood fade at the top */
+    content: ""; position: absolute; inset: 0 0 auto 0; height: 26px;
+    background: linear-gradient(rgba(0,0,0,.35), transparent);
+  }
+  .field { display: flex; align-items: flex-end; justify-content: space-around; padding: 0 14px 14px; overflow: hidden; }
+  .field .mob { flex: none; animation: bob 1.1s steps(2) infinite; filter: drop-shadow(3px 3px 0 rgba(0,0,0,.35)); }
+  @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+
+  /* inventory-style stat slots */
+  .slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 22px; }
+  .slot {
+    background: #1c130b; border: 4px solid var(--black);
+    box-shadow: inset 0 0 0 3px #5a4428, 0 5px 0 rgba(0,0,0,.45);
+    padding: 14px 12px; text-align: center;
+  }
+  .slot img { height: 36px; width: auto; display: block; margin: 0 auto 8px; }
+  .slot b { display: block; font: 16px/1.3 var(--pixel); color: var(--gold); text-shadow: 2px 2px 0 var(--black); }
+  .slot span { color: var(--muted); font-size: 18px; }
+
+  /* ---------- players table ---------- */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+  .search {
+    display: flex; align-items: center; gap: 10px;
+    background: #130d08; border: 3px solid var(--black);
+    box-shadow: inset 0 0 0 2px #5a4428;
+    padding: 8px 12px; width: min(340px, 100%);
+  }
+  .search img { height: 20px; width: auto; }
+  .search input {
+    flex: 1; min-width: 0; background: transparent; border: 0; outline: 0;
+    color: var(--ink); font: inherit; font-size: 22px;
+  }
+  .search input::placeholder { color: #7c6a4c; }
+  .updated { font-size: 19px; color: var(--muted); }
+  .updated b { color: var(--green); font-weight: normal; }
+
+  .table-wrap { padding: 0; overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; min-width: 700px; }
+  thead th {
+    position: sticky; top: 0;
+    background: #1a1209; color: var(--gold);
+    font: 9px/1.4 var(--pixel); text-transform: uppercase; text-align: left;
+    padding: 12px 10px; white-space: nowrap;
+    border-bottom: 3px solid var(--black);
+  }
+  thead th .h { display: inline-flex; align-items: center; gap: 8px; }
+  thead th img { height: 22px; width: auto; }
+  td { padding: 7px 10px; white-space: nowrap; border-bottom: 2px solid rgba(0,0,0,.45); font-size: 21px; }
+  tbody tr:nth-child(odd) { background: rgba(255,255,255,.025); }
+  tbody tr:hover { background: rgba(240,192,80,.10); }
+  tbody tr:last-child td { border-bottom: 0; }
   .num { text-align: right; font-variant-numeric: tabular-nums; }
-  .rank { color: var(--muted); width: 48px; }
-  .lvl { font-weight: 700; color: var(--accent-2); }
-  .name a { font-weight: 600; }
-  .dash { color: #4a5468; }
-  .small { font-size: 12px; color: var(--muted); margin-left: 8px; }
-  .empty { padding: 30px; text-align: center; color: var(--muted); }
-  .notice { background: #2a2216; border: 1px solid #4a3a1c; color: #e8c98a; padding: 10px 14px; border-radius: 8px; margin: 14px 0; font-size: 14px; }
+  th.num { text-align: right; }
+  .rank { width: 56px; font: 11px var(--pixel); color: var(--muted); }
+  .rank.r1 { color: #ffd34d; text-shadow: 0 0 8px rgba(255,211,77,.6); }
+  .rank.r2 { color: #dfe6ee; }
+  .rank.r3 { color: #e0955a; }
+  .lvl { font: 13px var(--pixel); color: var(--gold); text-shadow: 2px 2px 0 var(--black); }
+  .name { width: 100%; }
+  .name a { color: var(--ink); font-size: 23px; }
+  .name a:hover { color: var(--gold); }
+  .guild a { color: var(--green); }
+  .stat-val { color: var(--ink); }
+  .dash { color: #5a4a35; }
+  .small { font-size: 15px; color: var(--muted); margin-left: 8px; }
+  .small a { color: var(--muted); }
+  .empty { padding: 34px; text-align: center; color: var(--muted); }
+  .notice { background: #3a2a10; border: 3px solid var(--black); box-shadow: inset 0 0 0 2px #8a6a2b; color: #f2d58a; padding: 10px 14px; margin-bottom: 16px; }
 
-  /* Mobile: panel becomes a top bar */
+  footer { margin-top: 30px; text-align: center; color: #7c6a4c; font-size: 17px; }
+
+  /* ---------- small screens ---------- */
+  @media (max-width: 900px) {
+    .slots { grid-template-columns: repeat(2, 1fr); }
+    .grid-2 { grid-template-columns: 1fr; }
+  }
   @media (max-width: 760px) {
     body { flex-direction: column; }
-    aside { width: 100%; height: auto; position: static; flex-direction: row; flex-wrap: wrap; align-items: center; padding: 12px; border-right: 0; border-bottom: 1px solid var(--line); }
-    .brand { padding: 0 8px 0 4px; width: 100%; }
-    nav { display: flex; gap: 4px; flex-wrap: wrap; }
+    aside { position: static; width: 100%; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px; border-right: 0; border-bottom: 4px solid var(--black); box-shadow: inset 0 -3px 0 var(--gold-dark); padding: 12px; }
+    .logo { display: flex; align-items: center; gap: 12px; text-align: left; width: 100%; padding: 0; }
+    .logo .hero-sprite { height: 44px; }
+    .logo .hero-sprite img { transform: scale(.6); transform-origin: bottom center; }
+    .logo h1 { margin: 0; font-size: 12px; }
+    nav { flex-direction: row; flex-wrap: wrap; margin: 0; }
     .side-foot { display: none; }
+    .hero h2 { font-size: 18px; }
   }
+  @media (prefers-reduced-motion: reduce) { .field .mob { animation: none; } }
 </style>
 </head>
 <body>
 
 <aside>
-  <div class="brand"><span>Enemy</span> Watch<small>Rucoy Online tracker</small></div>
+  <div class="logo">
+    <div class="hero-sprite"><img class="sprite mob-logo" data-s="3" src="assets/monsters/knight.png" alt=""></div>
+    <div>
+      <h1>ENEMY<br>WATCH</h1>
+      <small>Rucoy Online tracker</small>
+    </div>
+  </div>
   <nav>
-    <a href="#intro" data-view="intro">Intro</a>
-    <a href="#players" data-view="players">Players</a>
-    <a class="soon" title="Coming later">Guilds <span class="tag">soon</span></a>
+    <a class="nav-btn" href="#intro" data-view="intro"><img src="assets/items/scroll.png" alt="">Intro</a>
+    <a class="nav-btn" href="#players" data-view="players"><img src="assets/items/sword.png" alt="">Players</a>
+    <a class="nav-btn soon" title="Coming later"><img src="assets/items/helmet.png" alt="">Guilds <span class="tag">SOON</span></a>
   </nav>
   <div class="side-foot" id="sideFoot">Loading…</div>
 </aside>
@@ -134,52 +241,70 @@
 <main>
   <!-- INTRO -->
   <section class="view" id="view-intro">
-    <h1>Enemy Watch</h1>
-    <p class="lead">A simple, always-free tracker of our enemy list in Rucoy Online: who they are, how strong they are, and which guild they sit in.</p>
-
-    <div class="stats-row">
-      <div class="stat"><b id="statPlayers">–</b><span>players tracked</span></div>
-      <div class="stat"><b id="statTop">–</b><span>highest level</span></div>
-      <div class="stat"><b id="statGuilds">–</b><span>guilds represented</span></div>
-      <div class="stat"><b id="statUpdated">–</b><span>last refreshed</span></div>
+    <div class="panel hero">
+      <div class="hero-top">
+        <h2 class="title">ENEMY WATCH</h2>
+        <p class="lead">Know your enemies. A free, always-updating list of the players we’re keeping an eye on in Rucoy Online: their level, their guild and their skills.</p>
+      </div>
+      <div class="field" id="field">
+        <img class="sprite mob" data-s="3"  src="assets/monsters/slime.png"       alt="" aria-hidden="true">
+        <img class="sprite mob" data-s="3" style="animation-delay:.2s" src="assets/monsters/pumpkin.png"     alt="" aria-hidden="true">
+        <img class="sprite mob" data-s="3" style="animation-delay:.5s" src="assets/monsters/minotaur.png"    alt="" aria-hidden="true">
+        <img class="sprite mob" data-s="3" style="animation-delay:.1s" src="assets/monsters/goblin_king.png" alt="" aria-hidden="true">
+        <img class="sprite mob" data-s="3" style="animation-delay:.7s" src="assets/monsters/yeti.png"        alt="" aria-hidden="true">
+        <img class="sprite mob" data-s="3" style="animation-delay:.3s" src="assets/monsters/golem.png"       alt="" aria-hidden="true">
+        <img class="sprite mob" data-s="3" style="animation-delay:.6s" src="assets/monsters/demon.png"       alt="" aria-hidden="true">
+        <img class="sprite mob" data-s="3" style="animation-delay:.4s" src="assets/monsters/vampire.png"     alt="" aria-hidden="true">
+        <img class="sprite mob" data-s="3" style="animation-delay:.8s" src="assets/monsters/rat_king.png"    alt="" aria-hidden="true">
+        <img class="sprite mob" data-s="3" style="animation-delay:.15s" src="assets/monsters/bunny.png"      alt="" aria-hidden="true">
+      </div>
     </div>
 
-    <div class="card">
-      <h2 style="margin-top:0">What you’ll find here</h2>
-      <ul>
-        <li><b>Players</b> – everyone on the list, sorted from the highest level to the lowest.</li>
-        <li>Each name links to their official Rucoy profile; guilds link to the official guild page.</li>
-        <li>Melee, distance, magic and defense are shown when a player is high enough level to be tracked on Rucoy Stats. If they can’t be found, they’re left out.</li>
-        <li><b>Guilds</b> – a guild overview is planned for later.</li>
-      </ul>
+    <div class="slots">
+      <div class="slot"><img src="assets/items/skull.png" alt=""><b id="statPlayers">–</b><span>enemies tracked</span></div>
+      <div class="slot"><img src="assets/items/crystal.png" alt=""><b id="statTop">–</b><span>highest level</span></div>
+      <div class="slot"><img src="assets/items/helmet.png" alt=""><b id="statGuilds">–</b><span>guilds spotted</span></div>
+      <div class="slot"><img src="assets/items/book.png" alt=""><b id="statUpdated">–</b><span>last refreshed</span></div>
     </div>
 
-    <div class="card">
-      <h2 style="margin-top:0">How it stays up to date</h2>
-      <p>Data is refreshed automatically a few times a day. Names shown are always the player’s <i>current</i> name, so renamed players are followed automatically. Levels, guilds and stats are re-checked on every refresh.</p>
+    <div class="grid-2">
+      <div class="panel">
+        <h3>WHAT’S HERE</h3>
+        <ul>
+          <li><b>Players</b>: everyone on the list, strongest first.</li>
+          <li>Names link to the official Rucoy profile, guilds to the official guild page.</li>
+          <li>Melee, distance, magic and defense appear when a player is strong enough to show up on the official highscores. Otherwise they are left out.</li>
+          <li><b>Guilds</b>: coming later.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>HOW IT STAYS FRESH</h3>
+        <p>The list refreshes by itself several times a day. Renamed a character? No problem, the page always shows the player’s <i>current</i> name.</p>
+        <p>Levels, guilds and skills are re-checked on every refresh.</p>
+      </div>
     </div>
   </section>
 
   <!-- PLAYERS -->
   <section class="view" id="view-players">
-    <h1>Players</h1>
+    <h2 class="title">PLAYERS</h2>
     <div class="toolbar">
-      <input id="search" type="search" placeholder="Search name or guild…" autocomplete="off">
+      <label class="search"><img src="assets/items/key.png" alt=""><input id="search" type="search" placeholder="Search name or guild…" autocomplete="off"></label>
       <span class="updated" id="updatedLabel"></span>
     </div>
     <div id="notice"></div>
-    <div class="table-wrap">
+    <div class="panel table-wrap">
       <table>
         <thead>
           <tr>
-            <th class="rank">#</th>
+            <th>#</th>
             <th>Name</th>
             <th class="num">Level</th>
             <th>Guild</th>
-            <th class="num">Melee</th>
-            <th class="num">Distance</th>
-            <th class="num">Magic</th>
-            <th class="num">Defense</th>
+            <th class="num"><span class="h"><img src="assets/items/sword.png" alt="">Melee</span></th>
+            <th class="num"><span class="h"><img src="assets/items/bow.png" alt="">Distance</span></th>
+            <th class="num"><span class="h"><img src="assets/items/staff.png" alt="">Magic</span></th>
+            <th class="num"><span class="h"><img src="assets/items/shield.png" alt="">Defense</span></th>
             <th>Last online</th>
           </tr>
         </thead>
@@ -187,12 +312,21 @@
       </table>
     </div>
   </section>
+
+  <footer>Fan-made tracker. Not affiliated with Rucoy Online. Game sprites belong to their respective owners.</footer>
 </main>
 
 <script>
 (function () {
   const $ = (id) => document.getElementById(id);
   let data = { players: [], updated: null };
+
+  /* scale pixel sprites by whole numbers */
+  document.querySelectorAll("img.sprite").forEach((img) => {
+    const s = +img.dataset.s || 3;
+    const apply = () => { img.style.width = img.naturalWidth * s + "px"; };
+    img.complete ? apply() : img.addEventListener("load", apply);
+  });
 
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmt = (n) => (typeof n === "number" ? n.toLocaleString("en-US") : null);
@@ -208,11 +342,11 @@
     return Math.round(h / 24) + " days ago";
   }
 
-  /* Routing: #intro (default) and #players */
+  /* routing: #intro (default) and #players */
   function route() {
     const view = location.hash === "#players" ? "players" : "intro";
     document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + view));
-    document.querySelectorAll("nav a[data-view]").forEach((a) => a.classList.toggle("active", a.dataset.view === view));
+    document.querySelectorAll(".nav-btn[data-view]").forEach((a) => a.classList.toggle("active", a.dataset.view === view));
     window.scrollTo(0, 0);
   }
 
@@ -222,9 +356,9 @@
     $("statTop").textContent = found.length ? fmt(Math.max(...found.map((p) => p.level))) : "–";
     const guilds = new Set(found.filter((p) => p.guild).map((p) => p.guild.toLowerCase()));
     $("statGuilds").textContent = found.length ? guilds.size : "–";
-    $("statUpdated").textContent = ago(data.updated) || "pending";
-    $("sideFoot").textContent = data.updated ? "Updated " + ago(data.updated) : "Waiting for first update";
-    $("updatedLabel").textContent = data.updated ? "Updated " + new Date(data.updated).toLocaleString() : "";
+    $("statUpdated").textContent = ago(data.updated) || "soon";
+    $("sideFoot").innerHTML = data.updated ? "Updated <b>" + esc(ago(data.updated)) + "</b>" : "Waiting for first update";
+    $("updatedLabel").innerHTML = data.updated ? "Updated <b>" + esc(new Date(data.updated).toLocaleString()) + "</b>" : "";
   }
 
   function renderPlayers() {
@@ -233,9 +367,9 @@
       !q || (p.name || "").toLowerCase().includes(q) || (p.guild || "").toLowerCase().includes(q)
     );
 
-    if (!data.updated) {
+    if (!data.updated && !$("notice").dataset.error) {
       $("notice").innerHTML = '<div class="notice">Levels and stats will appear after the first automatic update has run.</div>';
-    } else {
+    } else if (data.updated) {
       $("notice").innerHTML = "";
     }
 
@@ -247,16 +381,17 @@
     const dash = '<span class="dash">–</span>';
     $("rows").innerHTML = list.map((p, i) => {
       const s = p.stats || {};
-      const statCell = (k) => '<td class="num">' + (fmt(s[k]) || dash) + "</td>";
+      const statCell = (k) => '<td class="num stat-val">' + (fmt(s[k]) || dash) + "</td>";
       const guild = p.guild ? '<a href="' + esc(safeUrl(p.guild_url)) + '" target="_blank" rel="noopener">' + esc(p.guild) + "</a>" : dash;
       const level = p.found && typeof p.level === "number" ? fmt(p.level) : dash;
-      const statsLink = p.stats_url && p.stats ? '<a class="small" href="' + esc(safeUrl(p.stats_url)) + '" target="_blank" rel="noopener" title="Open on Rucoy Stats">stats</a>' : "";
+      const statsLink = p.stats_url && p.stats ? '<span class="small"><a href="' + esc(safeUrl(p.stats_url)) + '" target="_blank" rel="noopener" title="Open on Rucoy Stats">[stats]</a></span>' : "";
       const missing = p.found === false && data.updated ? '<span class="small">not found</span>' : "";
+      const rankCls = i < 3 && !q ? " r" + (i + 1) : "";
       return "<tr>" +
-        '<td class="rank">' + (i + 1) + "</td>" +
+        '<td class="rank' + rankCls + '">' + (i + 1) + "</td>" +
         '<td class="name"><a href="' + esc(safeUrl(p.profile_url)) + '" target="_blank" rel="noopener">' + esc(p.name) + "</a>" + statsLink + missing + "</td>" +
         '<td class="num lvl">' + level + "</td>" +
-        "<td>" + guild + "</td>" +
+        '<td class="guild">' + guild + "</td>" +
         statCell("melee") + statCell("distance") + statCell("magic") + statCell("defense") +
         "<td>" + (p.last_online ? esc(p.last_online) : dash) + "</td>" +
         "</tr>";
@@ -270,7 +405,10 @@
   fetch("data/players.json", { cache: "no-store" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((d) => { data = d; })
-    .catch(() => { $("notice").innerHTML = '<div class="notice">Couldn’t load player data.</div>'; })
+    .catch(() => {
+      $("notice").dataset.error = "1";
+      $("notice").innerHTML = '<div class="notice">Couldn’t load player data.</div>';
+    })
     .finally(() => { renderIntro(); renderPlayers(); });
 })();
 </script>
