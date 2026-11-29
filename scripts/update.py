@@ -27,7 +27,6 @@ OUT = ROOT / "data" / "players.json"
 
 OFFICIAL = "https://www.rucoyonline.com/characters/"
 GUILD_BASE = "https://www.rucoyonline.com/guild/"
-STATS_PAGE = "https://www.rucoystats.com/player/details/"
 HIGHSCORE = "https://www.rucoyonline.com/highscores/{skill}/{year}/{month}"
 
 SKILLS = ["melee", "distance", "magic", "defense"]
@@ -196,7 +195,6 @@ def main():
         if isinstance(info, dict):
             rec.update(info)
             rec["found"] = True
-            rec["stats_url"] = STATS_PAGE + quote(info["name"])
 
             stats = find_stats(hs, info["name"], info.get("born", "2016-01-01"))
             merged = dict(old.get("stats", {}))   # keep older values for skills not seen now
