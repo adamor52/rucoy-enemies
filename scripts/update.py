@@ -10,11 +10,20 @@ only contains players born from then on, so even a mid-level player can be in
 its top 100. We look up exactly that list (and the month before, as a safety
 margin) for each player. Players who are not in any top 100 simply get no
 stats, and those columns stay empty on the site.
+
+Speed and safety:
+- Pages are fetched in parallel (a few at a time, gently rate limited).
+- Every request has a timeout and a limited number of retries.
+- There is a global time budget. If it runs out, the run still finishes and
+  saves what it has, and players it did not reach keep their previous data.
 """
 import html
 import json
 import re
+import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote
@@ -33,7 +42,54 @@ SKILLS = ["melee", "distance", "magic", "defense"]
 FIRST_COHORT = (2016, 1)          # earliest "born since" list the site offers
 COHORT_OFFSETS = (0, -1)          # birth month, then the month before it
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; EnemyListBot/1.0)"}
-PAUSE = 0.4                       # seconds between requests, be polite
+
+WORKERS = 6                       # parallel requests
+MIN_INTERVAL = 0.25               # seconds between request starts (about 4 per second)
+TIME_BUDGET = 35 * 60             # stop fetching after this many seconds
+START = time.time()
+
+_local = threading.local()
+_rate_lock = threading.Lock()
+_next_slot = [0.0]
+
+
+def log(*args):
+    print(*args, flush=True)
+
+
+def session():
+    if not hasattr(_local, "s"):
+        _local.s = requests.Session()
+    return _local.s
+
+
+def throttle():
+    with _rate_lock:
+        now = time.time()
+        wait = max(0.0, _next_slot[0] - now)
+        _next_slot[0] = max(now, _next_slot[0]) + MIN_INTERVAL
+    if wait:
+        time.sleep(wait)
+
+
+def http_get(url):
+    """Returns page text, None for a 404, or 'error' if it could not be fetched."""
+    for attempt in range(4):
+        if time.time() - START > TIME_BUDGET:
+            return "error"
+        throttle()
+        try:
+            r = session().get(url, headers=HEADERS, timeout=(10, 20))
+            if r.status_code == 404:
+                return None
+            if r.status_code == 200:
+                return r.text
+            if r.status_code in (429, 500, 502, 503, 504):
+                time.sleep(5 * (attempt + 1))
+        except requests.RequestException:
+            pass
+        time.sleep(1.5 * (attempt + 1))
+    return "error"
 
 
 def read_names():
@@ -59,23 +115,8 @@ def cell(page, label):
     return m.group(1) if m else None
 
 
-def get(session, url):
-    """Returns page text, None for a 404, or 'error' after repeated failures."""
-    for attempt in range(3):
-        try:
-            r = session.get(url, headers=HEADERS, timeout=20)
-            if r.status_code == 404:
-                return None
-            if r.status_code == 200:
-                return r.text
-        except requests.RequestException:
-            pass
-        time.sleep(2 * (attempt + 1))
-    return "error"
-
-
-def fetch_official(session, name):
-    page = get(session, OFFICIAL + quote(name))
+def fetch_official(name):
+    page = http_get(OFFICIAL + quote(name))
     if page == "error":
         return "error"
     if page is None:
@@ -126,18 +167,12 @@ def parse_highscore(page):
     return result
 
 
-class Highscores:
-    def __init__(self, session):
-        self.session = session
-        self.cache = {}
-
-    def get(self, skill, year, month):
-        key = (skill, year, month)
-        if key not in self.cache:
-            page = get(self.session, HIGHSCORE.format(skill=skill, year=year, month=month))
-            time.sleep(PAUSE)
-            self.cache[key] = parse_highscore(page) if page not in (None, "error") else None
-        return self.cache[key]
+def fetch_highscore(key):
+    skill, year, month = key
+    page = http_get(HIGHSCORE.format(skill=skill, year=year, month=month))
+    if page in (None, "error"):
+        return None
+    return parse_highscore(page)
 
 
 def cohorts_for(born_iso):
@@ -155,20 +190,28 @@ def cohorts_for(born_iso):
     return out
 
 
-def find_stats(hs, name, born_iso):
-    stats = {}
-    for year, month in cohorts_for(born_iso):
-        for skill in SKILLS:
-            if skill in stats:
-                continue
-            table = hs.get(skill, year, month)
-            if table and name.lower() in table:
-                stats[skill] = table[name.lower()]
-    return stats
+def run_parallel(label, func, items):
+    """Runs func over items in parallel and logs progress. Keeps the order."""
+    total = len(items)
+    done = [0]
+    lock = threading.Lock()
+
+    def wrapped(item):
+        result = func(item)
+        with lock:
+            done[0] += 1
+            if done[0] % 25 == 0 or done[0] == total:
+                log(f"  {label}: {done[0]}/{total}  ({int(time.time() - START)}s)")
+        return result
+
+    with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+        return list(ex.map(wrapped, items))
 
 
 def main():
     names = read_names()
+    log(f"{len(names)} names in players.txt")
+
     previous = {}
     if OUT.exists():
         try:
@@ -177,14 +220,14 @@ def main():
         except Exception:
             pass
 
-    session = requests.Session()
-    hs = Highscores(session)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    records = []
 
-    for i, name in enumerate(names, 1):
-        info = fetch_official(session, name)
-        time.sleep(PAUSE)
+    # 1) Official profile pages
+    log("Fetching profiles...")
+    infos = run_parallel("profiles", fetch_official, names)
+
+    records = []
+    for name, info in zip(names, infos):
         old = previous.get(name.lower(), {})
         rec = {
             "query": name,
@@ -195,25 +238,54 @@ def main():
         if isinstance(info, dict):
             rec.update(info)
             rec["found"] = True
-
-            stats = find_stats(hs, info["name"], info.get("born", "2016-01-01"))
-            merged = dict(old.get("stats", {}))   # keep older values for skills not seen now
-            merged.update(stats)
-            if merged:
-                rec["stats"] = merged
-                rec["stats_updated"] = now if stats else old.get("stats_updated")
-        elif info == "error" and old.get("found"):
-            rec = old  # temporary failure: keep what we knew
-        print(f"[{i}/{len(names)}] {name}: level {rec.get('level', '?')} stats {rec.get('stats', '-')}")
+        elif info == "error" and old:
+            rec = old  # could not fetch right now: keep what we knew
         records.append(rec)
 
+    # 2) Highscore pages needed for these players (each page fetched once)
+    wanted = []
+    seen = set()
+    for rec in records:
+        if not rec.get("found"):
+            continue
+        for year, month in cohorts_for(rec.get("born", "2016-01-01")):
+            for skill in SKILLS:
+                key = (skill, year, month)
+                if key not in seen:
+                    seen.add(key)
+                    wanted.append(key)
+    log(f"Fetching {len(wanted)} highscore pages...")
+    tables = dict(zip(wanted, run_parallel("highscores", fetch_highscore, wanted)))
+
+    # 3) Match players against the highscore tables
+    for rec in records:
+        if not rec.get("found"):
+            continue
+        old = previous.get(rec["query"].lower(), {})
+        stats = {}
+        for year, month in cohorts_for(rec.get("born", "2016-01-01")):
+            for skill in SKILLS:
+                if skill in stats:
+                    continue
+                table = tables.get((skill, year, month))
+                if table and rec["name"].lower() in table:
+                    stats[skill] = table[rec["name"].lower()]
+        merged = dict(old.get("stats", {}))   # keep older values for skills not seen now
+        merged.update(stats)
+        rec.pop("stats_url", None)
+        if merged:
+            rec["stats"] = merged
+            rec["stats_updated"] = now if stats else old.get("stats_updated")
+        else:
+            rec.pop("stats", None)
+
     # Same current name reached through two different old names: keep one.
-    seen, unique = set(), []
+    seen_names, unique = set(), []
     for r in records:
         key = r["name"].lower()
-        if key in seen:
+        if key in seen_names:
             continue
-        seen.add(key)
+        seen_names.add(key)
         unique.append(r)
 
     unique.sort(key=lambda r: (not r.get("found"), -r.get("level", 0), r["name"].lower()))
@@ -223,8 +295,12 @@ def main():
         json.dumps({"updated": now, "count": len(unique), "players": unique}, indent=1, ensure_ascii=False),
         encoding="utf-8",
     )
-    print(f"Wrote {len(unique)} players to {OUT}")
+    with_stats = sum(1 for r in unique if r.get("stats"))
+    missing = sum(1 for r in unique if not r.get("found"))
+    log(f"Done in {int(time.time() - START)}s: {len(unique)} players, {with_stats} with stats, {missing} not found.")
+    if time.time() - START > TIME_BUDGET:
+        log("Time budget reached: some players kept their previous data.")
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
