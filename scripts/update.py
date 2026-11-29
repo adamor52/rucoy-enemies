@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Refreshes data/players.json from players.txt.
+"""Refreshes data/players.json from players.txt, using only rucoyonline.com.
 
-- Level, current name, guild, last online: rucoyonline.com character pages
-  (old names still redirect/resolve, and the page shows the CURRENT name).
-- Stats (melee / distance / magic / defense): rucoystats.com player page.
-  That site renders in JavaScript, so a headless browser (Playwright) is used.
-  If stats can't be found for a player, they are simply left out.
+- Character page   -> current name, level, guild, last online, birth date.
+- Highscore pages  -> melee / distance / magic / defense.
+
+Highscores only list the top 100, but they can be filtered by "born since"
+month. A player born in September 2016 is on the "since 09/2016" list, which
+only contains players born from then on, so even a mid-level player can be in
+its top 100. We look up exactly that list (and the month before, as a safety
+margin) for each player. Players who are not in any top 100 simply get no
+stats, and those columns stay empty on the site.
 """
 import html
 import json
 import re
-import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -18,25 +21,20 @@ from urllib.parse import quote
 
 import requests
 
-try:
-    from playwright.sync_api import sync_playwright
-except ImportError:  # stats are optional
-    sync_playwright = None
-
 ROOT = Path(__file__).resolve().parent.parent
 PLAYERS_TXT = ROOT / "players.txt"
 OUT = ROOT / "data" / "players.json"
-DEBUG = ROOT / "data" / "debug_stats.txt"
 
 OFFICIAL = "https://www.rucoyonline.com/characters/"
 GUILD_BASE = "https://www.rucoyonline.com/guild/"
-STATS = "https://www.rucoystats.com/player/details/"
+STATS_PAGE = "https://www.rucoystats.com/player/details/"
+HIGHSCORE = "https://www.rucoyonline.com/highscores/{skill}/{year}/{month}"
 
-# Stats are only tried for players at or above this level (rucoystats only
-# tracks higher-level players). Lower it if you want it to try more players.
-MIN_LEVEL_FOR_STATS = 100
-
+SKILLS = ["melee", "distance", "magic", "defense"]
+FIRST_COHORT = (2016, 1)          # earliest "born since" list the site offers
+COHORT_OFFSETS = (0, -1)          # birth month, then the month before it
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; EnemyListBot/1.0)"}
+PAUSE = 0.4                       # seconds between requests, be polite
 
 
 def read_names():
@@ -62,22 +60,27 @@ def cell(page, label):
     return m.group(1) if m else None
 
 
-def fetch_official(session, name):
-    url = OFFICIAL + quote(name)
-    page = None
+def get(session, url):
+    """Returns page text, None for a 404, or 'error' after repeated failures."""
     for attempt in range(3):
         try:
             r = session.get(url, headers=HEADERS, timeout=20)
             if r.status_code == 404:
                 return None
             if r.status_code == 200:
-                page = r.text
-                break
+                return r.text
         except requests.RequestException:
             pass
         time.sleep(2 * (attempt + 1))
-    if page is None:
+    return "error"
+
+
+def fetch_official(session, name):
+    page = get(session, OFFICIAL + quote(name))
+    if page == "error":
         return "error"
+    if page is None:
+        return None
 
     name_cell = cell(page, "Name")
     level_cell = cell(page, "Level")
@@ -99,33 +102,70 @@ def fetch_official(session, name):
     last = cell(page, "Last online")
     if last:
         info["last_online"] = strip_tags(last)
+
+    born = cell(page, "Born")
+    if born:
+        try:
+            d = datetime.strptime(strip_tags(born), "%B %d, %Y")
+            info["born"] = d.strftime("%Y-%m-%d")
+        except ValueError:
+            pass
     return info
 
 
-def parse_stats(text):
+def parse_highscore(page):
+    """Returns {lowercase name: value} for one highscore page."""
+    result = {}
+    for m in re.finditer(
+        r"<tr>\s*<td>\s*\d+\s*</td>\s*<td>(.*?)</td>\s*<td>\s*([\d,]+)\s*</td>", page, re.S
+    ):
+        a = re.search(r"<a [^>]*>(.*?)</a>", m.group(1), re.S)
+        if not a:
+            continue
+        name = strip_tags(a.group(1)).lower()
+        result[name] = int(m.group(2).replace(",", ""))
+    return result
+
+
+class Highscores:
+    def __init__(self, session):
+        self.session = session
+        self.cache = {}
+
+    def get(self, skill, year, month):
+        key = (skill, year, month)
+        if key not in self.cache:
+            page = get(self.session, HIGHSCORE.format(skill=skill, year=year, month=month))
+            time.sleep(PAUSE)
+            self.cache[key] = parse_highscore(page) if page not in (None, "error") else None
+        return self.cache[key]
+
+
+def cohorts_for(born_iso):
+    year, month = int(born_iso[:4]), int(born_iso[5:7])
+    out = []
+    for off in COHORT_OFFSETS:
+        m = month + off
+        y = year
+        if m < 1:
+            m, y = 12, y - 1
+        if (y, m) >= FIRST_COHORT:
+            out.append((y, m))
+    if not out:
+        out.append(FIRST_COHORT)
+    return out
+
+
+def find_stats(hs, name, born_iso):
     stats = {}
-    labels = {
-        "melee": ["Melee"],
-        "distance": ["Distance"],
-        "magic": ["Magic"],
-        "defense": ["Defense", "Defence"],
-    }
-    for key, names in labels.items():
-        for lab in names:
-            m = re.search(r"\b" + lab + r"\b[\s:\-]*([0-9][0-9,.]*)", text, re.I)
-            if m:
-                digits = re.sub(r"[^\d]", "", m.group(1))
-                if digits:
-                    stats[key] = int(digits)
-                    break
+    for year, month in cohorts_for(born_iso):
+        for skill in SKILLS:
+            if skill in stats:
+                continue
+            table = hs.get(skill, year, month)
+            if table and name.lower() in table:
+                stats[skill] = table[name.lower()]
     return stats
-
-
-def fetch_stats(page, name):
-    page.goto(STATS + quote(name), wait_until="networkidle", timeout=30000)
-    page.wait_for_timeout(1500)
-    text = page.inner_text("body")
-    return parse_stats(text), text
 
 
 def main():
@@ -139,9 +179,13 @@ def main():
             pass
 
     session = requests.Session()
+    hs = Highscores(session)
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     records = []
+
     for i, name in enumerate(names, 1):
         info = fetch_official(session, name)
+        time.sleep(PAUSE)
         old = previous.get(name.lower(), {})
         rec = {
             "query": name,
@@ -152,47 +196,18 @@ def main():
         if isinstance(info, dict):
             rec.update(info)
             rec["found"] = True
-            rec["stats_url"] = STATS + quote(info["name"])
+            rec["stats_url"] = STATS_PAGE + quote(info["name"])
+
+            stats = find_stats(hs, info["name"], info.get("born", "2016-01-01"))
+            merged = dict(old.get("stats", {}))   # keep older values for skills not seen now
+            merged.update(stats)
+            if merged:
+                rec["stats"] = merged
+                rec["stats_updated"] = now if stats else old.get("stats_updated")
         elif info == "error" and old.get("found"):
             rec = old  # temporary failure: keep what we knew
-        print(f"[{i}/{len(names)}] {name}: {rec.get('level', 'not found')}")
+        print(f"[{i}/{len(names)}] {name}: level {rec.get('level', '?')} stats {rec.get('stats', '-')}")
         records.append(rec)
-        time.sleep(0.4)
-
-    # Stats pass
-    debug_text = None
-    if sync_playwright is not None:
-        targets = [r for r in records if r.get("found") and r["level"] >= MIN_LEVEL_FOR_STATS]
-        with sync_playwright() as pw:
-            browser = pw.chromium.launch()
-            ctx = browser.new_context(user_agent=HEADERS["User-Agent"])
-            page = ctx.new_page()
-            for i, rec in enumerate(targets, 1):
-                old = previous.get(rec["query"].lower(), {})
-                try:
-                    stats, text = fetch_stats(page, rec["name"])
-                except Exception as e:  # noqa: BLE001
-                    print(f"  stats error for {rec['name']}: {e}", file=sys.stderr)
-                    stats, text = {}, None
-                if stats:
-                    rec["stats"] = stats
-                    rec["stats_updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-                else:
-                    if old.get("stats"):  # keep older stats rather than dropping them
-                        rec["stats"] = old["stats"]
-                        rec["stats_updated"] = old.get("stats_updated")
-                    if debug_text is None and text:
-                        debug_text = f"--- {rec['name']} ---\n{text[:3000]}"
-                print(f"  stats [{i}/{len(targets)}] {rec['name']}: {stats or 'none'}")
-                time.sleep(0.5)
-            browser.close()
-    else:
-        print("Playwright not installed: skipping stats.")
-
-    if debug_text:
-        DEBUG.write_text(debug_text, encoding="utf-8")
-    elif DEBUG.exists():
-        DEBUG.unlink()
 
     # Same current name reached through two different old names: keep one.
     seen, unique = set(), []
@@ -207,15 +222,7 @@ def main():
 
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(
-        json.dumps(
-            {
-                "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                "count": len(unique),
-                "players": unique,
-            },
-            indent=1,
-            ensure_ascii=False,
-        ),
+        json.dumps({"updated": now, "count": len(unique), "players": unique}, indent=1, ensure_ascii=False),
         encoding="utf-8",
     )
     print(f"Wrote {len(unique)} players to {OUT}")
