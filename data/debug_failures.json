@@ -28,20 +28,6 @@
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
-  "query": "thearonlv",
-  "state": "parse",
-  "reason": "page not recognised",
-  "tried": "thearonlv",
-  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
- },
- {
-  "query": "marcha vl",
-  "state": "parse",
-  "reason": "page not recognised",
-  "tried": "marcha vl",
-  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
- },
- {
   "query": "mele ahmet",
   "state": "parse",
   "reason": "page not recognised",
@@ -71,208 +57,87 @@
  },
  {
   "query": "lemniskata",
-  "state": "error",
-  "reason": "http 429"
+  "state": "parse",
+  "reason": "page not recognised",
+  "tried": "lemniskata",
+  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
   "query": "il fanta li",
-  "state": "error",
-  "reason": "http 429"
+  "state": "parse",
+  "reason": "page not recognised",
+  "tried": "il fanta li",
+  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
   "query": "cxsmos",
-  "state": "error",
-  "reason": "http 429"
+  "state": "parse",
+  "reason": "page not recognised",
+  "tried": "cxsmos",
+  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
   "query": "ziemniak to ja",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "archer bandi",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "holy smoket",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Xl Szczuras Xl",
-  "state": "error",
-  "reason": "http 429"
+  "state": "parse",
+  "reason": "page not recognised",
+  "tried": "ziemniak to ja",
+  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
   "query": "Mr Outlaw",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Qts Alecrity",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Serapio Tilapio",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Dewastator Dwa",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Tr Anarchy Tr",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "limma dmg",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "princesa eoz",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Krolikowa",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "wasioo",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "maksimchel",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "twix bdjl",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "trz doner box",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "markyen",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "warm touch",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "ad yok",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "aarush sagar",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "gurkan tr",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "farxodov",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "dragen xz",
-  "state": "error",
-  "reason": "time budget reached"
+  "state": "parse",
+  "reason": "page not recognised",
+  "tried": "Mr Outlaw",
+  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
   "query": "jose el vergas putinmolodec",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "farm fury",
-  "state": "error",
-  "reason": "time budget reached"
+  "state": "parse",
+  "reason": "page not recognised",
+  "tried": "jose el vergas putinmolodec",
+  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
   "query": "hiiele",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "mhr nexus",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "il safe zone il",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "mamik kl",
-  "state": "error",
-  "reason": "time budget reached"
+  "state": "parse",
+  "reason": "page not recognised",
+  "tried": "hiiele",
+  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
   "query": "danielecraft",
   "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "uwqi",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "Tym Kola",
-  "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Adolf Gltler",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Jhvq",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Erggdhg",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Anymonus",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Lwdbf",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Whisamakak",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Il Coloki Il",
@@ -300,7 +165,7 @@
   "reason": "time budget reached"
  },
  {
-  "query": "Divine Flooo XI",
+  "query": "Divine Flooo Xl",
   "state": "error",
   "reason": "time budget reached"
  },
@@ -310,7 +175,117 @@
   "reason": "time budget reached"
  },
  {
+  "query": "Gold Era",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "Shivam Ff",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "Mnxs",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "Kal Vas Flam",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "Giammaria",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "lock is back",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "Il Wass Wx Il",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "anka bs",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "akyra vl",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "kapany",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "celest suki",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
   "query": "gor aress xl",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "rxndom",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "atkking",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "il loy il",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "uguraliasaf",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "navia thighs",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "maels",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "etakitu",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "aordax",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "kevlarich",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "njgjhh",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "benbaris",
   "state": "error",
   "reason": "time budget reached"
  },
@@ -320,7 +295,42 @@
   "reason": "time budget reached"
  },
  {
+  "query": "esref tek Il",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "Sawtalmawt",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "Tize Gamer Yt",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "kkhoer",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "chopicat",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "mini xll cruel",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
   "query": "kitin xr",
+  "state": "error",
+  "reason": "time budget reached"
+ },
+ {
+  "query": "Il El Rey Ill",
   "state": "error",
   "reason": "time budget reached"
  },
