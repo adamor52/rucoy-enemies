@@ -4,6 +4,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "insisiblev",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/insisiblev"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -11,13 +15,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "bad mahmut emi",
-  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
- },
- {
-  "query": "fallen kuagws",
-  "state": "parse",
-  "reason": "page not recognised",
-  "tried": "fallen kuagws",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/bad%20mahmut%20emi"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -25,6 +26,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "richarmiley",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/richarmiley"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -32,6 +37,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "mele ahmet",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/mele%20ahmet"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -39,6 +48,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "kaqas df",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/kaqas%20df"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -46,6 +59,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "blazeom amd",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/blazeom%20amd"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -53,6 +70,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "clayn pirs",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/clayn%20pirs"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -60,6 +81,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "lemniskata",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/lemniskata"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -67,13 +92,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "il fanta li",
-  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
- },
- {
-  "query": "cxsmos",
-  "state": "parse",
-  "reason": "page not recognised",
-  "tried": "cxsmos",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/il%20fanta%20li"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -81,6 +103,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "ziemniak to ja",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/ziemniak%20to%20ja"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -88,6 +114,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "Mr Outlaw",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/Mr%20Outlaw"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -95,6 +125,10 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "jose el vergas putinmolodec",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/jose%20el%20vergas%20putinmolodec"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
@@ -102,122 +136,102 @@
   "state": "parse",
   "reason": "page not recognised",
   "tried": "hiiele",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/hiiele"
+  ],
   "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
   "query": "danielecraft",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Adolf Gltler",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Jhvq",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Erggdhg",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Anymonus",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Lwdbf",
-  "state": "error",
-  "reason": "http 429"
- },
- {
-  "query": "Whisamakak",
-  "state": "error",
-  "reason": "http 429"
+  "state": "parse",
+  "reason": "page not recognised",
+  "tried": "danielecraft",
+  "final_url": "https://www.rucoyonline.com/characters",
+  "redirects": [
+   "302 https://www.rucoyonline.com/characters/danielecraft"
+  ],
+  "snippet": "Rucoy Online (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-ana"
  },
  {
   "query": "Il Coloki Il",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Jeksdns",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Xxxay",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Snakaiq",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Xll Supri Xll",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Divine Flooo Xl",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Johansicario",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Gold Era",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Shivam Ff",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Mnxs",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Kal Vas Flam",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Giammaria",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "lock is back",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "Il Wass Wx Il",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "anka bs",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "akyra vl",
   "state": "error",
-  "reason": "time budget reached"
+  "reason": "http 429"
  },
  {
   "query": "kapany",
@@ -230,7 +244,7 @@
   "reason": "time budget reached"
  },
  {
-  "query": "gor aress xl",
+  "query": "god aress xl",
   "state": "error",
   "reason": "time budget reached"
  },
@@ -285,17 +299,7 @@
   "reason": "time budget reached"
  },
  {
-  "query": "benbaris",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
   "query": "biolog bs",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "esref tek Il",
   "state": "error",
   "reason": "time budget reached"
  },
@@ -305,32 +309,7 @@
   "reason": "time budget reached"
  },
  {
-  "query": "Tize Gamer Yt",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "kkhoer",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "chopicat",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "mini xll cruel",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
   "query": "kitin xr",
-  "state": "error",
-  "reason": "time budget reached"
- },
- {
-  "query": "Il El Rey Ill",
   "state": "error",
   "reason": "time budget reached"
  },

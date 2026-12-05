@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T11:46:18+00:00",
- "count": 388,
+ "updated": "2026-12-05T13:22:56+00:00",
+ "count": 386,
  "players": [
   {
    "query": "sushi sashimi",
@@ -16,7 +16,8 @@
     "melee": 733,
     "defense": 672
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "evil kaiser",
@@ -32,7 +33,8 @@
     "melee": 709,
     "defense": 638
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "ntd bxrricxde",
@@ -48,7 +50,8 @@
     "magic": 677,
     "defense": 650
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "turbo pasat hrd",
@@ -75,28 +78,30 @@
    "level": 803,
    "guild": "Anjos Da Noite",
    "guild_url": "https://www.rucoyonline.com/guild/Anjos%20Da%20Noite",
-   "last_online": "about 3 hours ago",
+   "last_online": "currently online",
    "born": "2021-10-30",
    "profile_url": "https://www.rucoyonline.com/characters/Deusopender",
    "stats": {
     "melee": 743,
     "defense": 637
    },
-   "stats_updated": "2026-12-04T12:45:07+00:00"
+   "stats_updated": "2026-12-04T12:45:07+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "feared fxre",
    "found": true,
    "name": "Hxlhest",
    "level": 800,
-   "last_online": "about 8 hours ago",
+   "last_online": "about 9 hours ago",
    "born": "2018-01-06",
    "profile_url": "https://www.rucoyonline.com/characters/Hxlhest",
    "stats": {
     "magic": 732,
     "defense": 650
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "femboy santa",
@@ -105,7 +110,7 @@
    "level": 782,
    "guild": "Divine",
    "guild_url": "https://www.rucoyonline.com/guild/Divine",
-   "last_online": "18 minutes ago",
+   "last_online": "about 2 hours ago",
    "born": "2022-07-29",
    "profile_url": "https://www.rucoyonline.com/characters/Divine%20Apollo",
    "stats": {
@@ -123,22 +128,24 @@
    "level": 782,
    "guild": "Astral Alliance",
    "guild_url": "https://www.rucoyonline.com/guild/Astral%20Alliance",
-   "last_online": "about 8 hours ago",
+   "last_online": "about 9 hours ago",
    "born": "2017-04-15",
-   "profile_url": "https://www.rucoyonline.com/characters/New%20Aerys"
+   "profile_url": "https://www.rucoyonline.com/characters/New%20Aerys",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "last eclipse",
    "found": true,
    "name": "Last Eclipse",
    "level": 781,
-   "last_online": "about 13 hours ago",
+   "last_online": "about 14 hours ago",
    "born": "2017-01-24",
    "profile_url": "https://www.rucoyonline.com/characters/Last%20Eclipse",
    "stats": {
     "melee": 677
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "evil from away",
@@ -147,13 +154,14 @@
    "level": 777,
    "guild": "The Last Hunters",
    "guild_url": "https://www.rucoyonline.com/guild/The%20Last%20Hunters",
-   "last_online": "22 minutes ago",
+   "last_online": "currently online",
    "born": "2016-08-11",
    "profile_url": "https://www.rucoyonline.com/characters/Hell%20Exu",
    "stats": {
     "magic": 686
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "black hazee",
@@ -162,14 +170,15 @@
    "level": 775,
    "guild": "Valinor",
    "guild_url": "https://www.rucoyonline.com/guild/Valinor",
-   "last_online": "currently online",
+   "last_online": "12 minutes ago",
    "born": "2017-02-16",
    "profile_url": "https://www.rucoyonline.com/characters/Black%20Hazee",
    "stats": {
     "magic": 708,
     "defense": 650
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "pump ilord",
@@ -178,9 +187,10 @@
    "level": 756,
    "guild": "Spiritual Journey",
    "guild_url": "https://www.rucoyonline.com/guild/Spiritual%20Journey",
-   "last_online": "about 18 hours ago",
+   "last_online": "about 19 hours ago",
    "born": "2016-10-23",
-   "profile_url": "https://www.rucoyonline.com/characters/Nuke%20France"
+   "profile_url": "https://www.rucoyonline.com/characters/Nuke%20France",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "lock is back",
@@ -189,7 +199,8 @@
    "level": 755,
    "last_online": "about 19 hours ago",
    "born": "2018-03-21",
-   "profile_url": "https://www.rucoyonline.com/characters/Extasiss"
+   "profile_url": "https://www.rucoyonline.com/characters/Extasiss",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "void sociallyx",
@@ -218,7 +229,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Hollywood",
    "last_online": "currently online",
    "born": "2016-11-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Brain%20Moser"
+   "profile_url": "https://www.rucoyonline.com/characters/Brain%20Moser",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "astral meteoric",
@@ -227,13 +239,14 @@
    "level": 728,
    "guild": "Revoltz",
    "guild_url": "https://www.rucoyonline.com/guild/Revoltz",
-   "last_online": "about 11 hours ago",
+   "last_online": "about 13 hours ago",
    "born": "2017-02-25",
    "profile_url": "https://www.rucoyonline.com/characters/Eo%20Flaash",
    "stats": {
     "distance": 666
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "nega pew pew",
@@ -266,7 +279,8 @@
    "stats": {
     "melee": 647
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "shadow mxnarch",
@@ -275,7 +289,7 @@
    "level": 700,
    "guild": "Prince",
    "guild_url": "https://www.rucoyonline.com/guild/Prince",
-   "last_online": "about 8 hours ago",
+   "last_online": "about 9 hours ago",
    "born": "2016-11-26",
    "profile_url": "https://www.rucoyonline.com/characters/True%20Aszarxth",
    "stats": {
@@ -295,7 +309,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Valinor",
    "last_online": "currently online",
    "born": "2017-01-06",
-   "profile_url": "https://www.rucoyonline.com/characters/Narqqo"
+   "profile_url": "https://www.rucoyonline.com/characters/Narqqo",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "npc bloodmoon",
@@ -311,7 +326,8 @@
     "distance": 670,
     "defense": 605
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "pixie cxrlos",
@@ -320,13 +336,14 @@
    "level": 688,
    "guild": "Lotus",
    "guild_url": "https://www.rucoyonline.com/guild/Lotus",
-   "last_online": "currently online",
+   "last_online": "about 1 hour ago",
    "born": "2016-08-27",
    "profile_url": "https://www.rucoyonline.com/characters/Don%20Cxrlos",
    "stats": {
     "magic": 680
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "skidooo",
@@ -351,13 +368,14 @@
    "level": 685,
    "guild": "Valinor",
    "guild_url": "https://www.rucoyonline.com/guild/Valinor",
-   "last_online": "about 1 hour ago",
+   "last_online": "21 minutes ago",
    "born": "2019-11-12",
    "profile_url": "https://www.rucoyonline.com/characters/Deadly%20Vortex",
    "stats": {
     "distance": 677
    },
-   "stats_updated": "2026-12-04T12:45:07+00:00"
+   "stats_updated": "2026-12-04T12:45:07+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "catboy ace",
@@ -366,13 +384,14 @@
    "level": 684,
    "guild": "Death Row",
    "guild_url": "https://www.rucoyonline.com/guild/Death%20Row",
-   "last_online": "currently online",
+   "last_online": "about 3 hours ago",
    "born": "2020-04-18",
    "profile_url": "https://www.rucoyonline.com/characters/Catboy%20Ace",
    "stats": {
     "magic": 638
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "lord mxge",
@@ -381,9 +400,10 @@
    "level": 684,
    "guild": "Hunters Xl",
    "guild_url": "https://www.rucoyonline.com/guild/Hunters%20Xl",
-   "last_online": "about 7 hours ago",
+   "last_online": "about 8 hours ago",
    "born": "2017-07-19",
-   "profile_url": "https://www.rucoyonline.com/characters/Rose%20Oriana"
+   "profile_url": "https://www.rucoyonline.com/characters/Rose%20Oriana",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "stereo love",
@@ -396,7 +416,8 @@
    "stats": {
     "distance": 646
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "gotic zibiuz vk",
@@ -423,7 +444,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Vanguard%20Eternal%20Realm",
    "last_online": "6 days ago",
    "born": "2019-07-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Ver%20Il%20Archer"
+   "profile_url": "https://www.rucoyonline.com/characters/Ver%20Il%20Archer",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "my type",
@@ -432,13 +454,14 @@
    "level": 668,
    "guild": "Rise Of The Witches",
    "guild_url": "https://www.rucoyonline.com/guild/Rise%20Of%20The%20Witches",
-   "last_online": "about 4 hours ago",
+   "last_online": "7 minutes ago",
    "born": "2017-12-04",
    "profile_url": "https://www.rucoyonline.com/characters/Fallik%20Bow",
    "stats": {
     "distance": 637
    },
-   "stats_updated": "2026-11-29T19:52:56+00:00"
+   "stats_updated": "2026-11-29T19:52:56+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "lethal homicide",
@@ -454,18 +477,20 @@
     "magic": 613,
     "defense": 529
    },
-   "stats_updated": "2026-11-29T10:00:46+00:00"
+   "stats_updated": "2026-11-29T10:00:46+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "freezya",
    "found": true,
    "name": "Il Tharz",
-   "level": 660,
+   "level": 661,
    "guild": "The Empire Of Shadows",
    "guild_url": "https://www.rucoyonline.com/guild/The%20Empire%20Of%20Shadows",
    "last_online": "currently online",
    "born": "2018-02-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Il%20Tharz"
+   "profile_url": "https://www.rucoyonline.com/characters/Il%20Tharz",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "akyra vl",
@@ -480,7 +505,8 @@
    "stats": {
     "melee": 640
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "fallen illusion",
@@ -491,7 +517,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Schizophrenia",
    "last_online": "3 days ago",
    "born": "2017-08-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Uwu%20Felix"
+   "profile_url": "https://www.rucoyonline.com/characters/Uwu%20Felix",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Kal Vas Flam",
@@ -507,7 +534,8 @@
     "magic": 632,
     "defense": 584
    },
-   "stats_updated": "2026-12-04T12:45:07+00:00"
+   "stats_updated": "2026-12-04T12:45:07+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "lust aurora",
@@ -516,9 +544,10 @@
    "level": 658,
    "guild": "Guilt Of Virtue",
    "guild_url": "https://www.rucoyonline.com/guild/Guilt%20Of%20Virtue",
-   "last_online": "2 minutes ago",
+   "last_online": "22 minutes ago",
    "born": "2017-12-14",
-   "profile_url": "https://www.rucoyonline.com/characters/Virtue%20Asmodeus"
+   "profile_url": "https://www.rucoyonline.com/characters/Virtue%20Asmodeus",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Confiote",
@@ -527,9 +556,10 @@
    "level": 653,
    "guild": "Yakuza",
    "guild_url": "https://www.rucoyonline.com/guild/Yakuza",
-   "last_online": "about 5 hours ago",
+   "last_online": "about 7 hours ago",
    "born": "2017-08-14",
-   "profile_url": "https://www.rucoyonline.com/characters/Sanctifiedd%20Bow"
+   "profile_url": "https://www.rucoyonline.com/characters/Sanctifiedd%20Bow",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Il Wass Wx Il",
@@ -544,16 +574,18 @@
    "stats": {
     "magic": 647
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "itz hell break",
    "found": true,
    "name": "Ghostman Dmr",
    "level": 650,
-   "last_online": "25 minutes ago",
+   "last_online": "currently online",
    "born": "2019-01-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Ghostman%20Dmr"
+   "profile_url": "https://www.rucoyonline.com/characters/Ghostman%20Dmr",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "hxll of ice",
@@ -578,9 +610,10 @@
    "level": 645,
    "guild": "Mpgrs",
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
-   "last_online": "23 minutes ago",
+   "last_online": "about 1 hour ago",
    "born": "2019-10-09",
-   "profile_url": "https://www.rucoyonline.com/characters/Dark%20Bow%20Mpgr"
+   "profile_url": "https://www.rucoyonline.com/characters/Dark%20Bow%20Mpgr",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "kapany",
@@ -596,7 +629,8 @@
     "melee": 680,
     "defense": 590
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "vip potter ez",
@@ -605,7 +639,8 @@
    "level": 644,
    "last_online": "3 days ago",
    "born": "2018-08-12",
-   "profile_url": "https://www.rucoyonline.com/characters/Vip%20Potter%20Ez"
+   "profile_url": "https://www.rucoyonline.com/characters/Vip%20Potter%20Ez",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "wand of zenitsu",
@@ -614,9 +649,10 @@
    "level": 644,
    "guild": "Camorra",
    "guild_url": "https://www.rucoyonline.com/guild/Camorra",
-   "last_online": "currently online",
+   "last_online": "7 minutes ago",
    "born": "2018-11-23",
-   "profile_url": "https://www.rucoyonline.com/characters/Wand%20Of%20Zenitsu"
+   "profile_url": "https://www.rucoyonline.com/characters/Wand%20Of%20Zenitsu",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "acerolarion",
@@ -627,7 +663,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Rellusent",
    "last_online": "currently online",
    "born": "2016-12-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Acerolarion"
+   "profile_url": "https://www.rucoyonline.com/characters/Acerolarion",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mikro chlen",
@@ -654,16 +691,17 @@
    "level": 640,
    "guild": "Kreuz",
    "guild_url": "https://www.rucoyonline.com/guild/Kreuz",
-   "last_online": "about 17 hours ago",
+   "last_online": "about 19 hours ago",
    "born": "2020-09-24",
-   "profile_url": "https://www.rucoyonline.com/characters/Chama%20Chan"
+   "profile_url": "https://www.rucoyonline.com/characters/Chama%20Chan",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "pensamsorririam",
    "found": true,
    "name": "Pensamsorririam",
    "level": 639,
-   "last_online": "currently online",
+   "last_online": "about 1 hour ago",
    "born": "2019-02-11",
    "profile_url": "https://www.rucoyonline.com/characters/Pensamsorririam",
    "stats": {
@@ -688,7 +726,8 @@
     "magic": 697,
     "defense": 594
    },
-   "stats_updated": "2026-12-04T12:45:07+00:00"
+   "stats_updated": "2026-12-04T12:45:07+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "abra dela cpun",
@@ -697,18 +736,20 @@
    "level": 637,
    "guild": "Kreuz",
    "guild_url": "https://www.rucoyonline.com/guild/Kreuz",
-   "last_online": "3 days ago",
+   "last_online": "about 1 hour ago",
    "born": "2017-05-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Abra%20Dela%20Cpun"
+   "profile_url": "https://www.rucoyonline.com/characters/Abra%20Dela%20Cpun",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "prince rudder",
    "found": true,
    "name": "True Rxdderz",
    "level": 637,
-   "last_online": "about 8 hours ago",
+   "last_online": "about 9 hours ago",
    "born": "2018-11-04",
-   "profile_url": "https://www.rucoyonline.com/characters/True%20Rxdderz"
+   "profile_url": "https://www.rucoyonline.com/characters/True%20Rxdderz",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "kotomine kirei",
@@ -717,13 +758,14 @@
    "level": 636,
    "guild": "Victory Of The Knights",
    "guild_url": "https://www.rucoyonline.com/guild/Victory%20Of%20The%20Knights",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 4 hours ago",
    "born": "2019-04-17",
    "profile_url": "https://www.rucoyonline.com/characters/Kotomine%20Kirei",
    "stats": {
     "distance": 645
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "cookiez servant",
@@ -732,7 +774,7 @@
    "level": 630,
    "guild": "Spiritual Journey",
    "guild_url": "https://www.rucoyonline.com/guild/Spiritual%20Journey",
-   "last_online": "about 1 hour ago",
+   "last_online": "about 3 hours ago",
    "born": "2016-10-31",
    "profile_url": "https://www.rucoyonline.com/characters/Cookiez%20Servant",
    "stats": {
@@ -752,7 +794,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/X%20Czarny%20Feniks%20X",
    "last_online": "2 months ago",
    "born": "2018-04-09",
-   "profile_url": "https://www.rucoyonline.com/characters/Grim%20Reaper%20Ii"
+   "profile_url": "https://www.rucoyonline.com/characters/Grim%20Reaper%20Ii",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Ymauri xl",
@@ -761,9 +804,10 @@
    "level": 628,
    "guild": "Viltrum",
    "guild_url": "https://www.rucoyonline.com/guild/Viltrum",
-   "last_online": "about 9 hours ago",
+   "last_online": "about 11 hours ago",
    "born": "2020-05-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Glass%20Soul"
+   "profile_url": "https://www.rucoyonline.com/characters/Glass%20Soul",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "shadoow demon",
@@ -772,9 +816,10 @@
    "level": 628,
    "guild": "Il Horde Il",
    "guild_url": "https://www.rucoyonline.com/guild/Il%20Horde%20Il",
-   "last_online": "about 4 hours ago",
+   "last_online": "about 6 hours ago",
    "born": "2016-08-19",
-   "profile_url": "https://www.rucoyonline.com/characters/Shadoow%20Demon"
+   "profile_url": "https://www.rucoyonline.com/characters/Shadoow%20Demon",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "hello kxtty",
@@ -783,7 +828,7 @@
    "level": 627,
    "guild": "Hunters Xl",
    "guild_url": "https://www.rucoyonline.com/guild/Hunters%20Xl",
-   "last_online": "5 minutes ago",
+   "last_online": "about 2 hours ago",
    "born": "2017-06-27",
    "profile_url": "https://www.rucoyonline.com/characters/Hello%20Kxtty",
    "stats": {
@@ -801,9 +846,10 @@
    "level": 627,
    "guild": "Order Of Kurwaq",
    "guild_url": "https://www.rucoyonline.com/guild/Order%20Of%20Kurwaq",
-   "last_online": "1 day ago",
+   "last_online": "22 minutes ago",
    "born": "2020-08-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Lord%20Many"
+   "profile_url": "https://www.rucoyonline.com/characters/Lord%20Many",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "owned by gxnza",
@@ -812,9 +858,10 @@
    "level": 627,
    "guild": "Il Familia Pollito Il",
    "guild_url": "https://www.rucoyonline.com/guild/Il%20Familia%20Pollito%20Il",
-   "last_online": "9 days ago",
+   "last_online": "10 days ago",
    "born": "2017-01-16",
-   "profile_url": "https://www.rucoyonline.com/characters/Yami%20Abismal"
+   "profile_url": "https://www.rucoyonline.com/characters/Yami%20Abismal",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "eduzin otb",
@@ -841,7 +888,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Victory%20Of%20The%20Knights",
    "last_online": "currently online",
    "born": "2019-05-06",
-   "profile_url": "https://www.rucoyonline.com/characters/Daddy%20Thragg"
+   "profile_url": "https://www.rucoyonline.com/characters/Daddy%20Thragg",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "deadly wars",
@@ -850,31 +898,34 @@
    "level": 624,
    "guild": "Bande De Joyeux Loufoques",
    "guild_url": "https://www.rucoyonline.com/guild/Bande%20De%20Joyeux%20Loufoques",
-   "last_online": "currently online",
+   "last_online": "about 2 hours ago",
    "born": "2020-08-14",
    "profile_url": "https://www.rucoyonline.com/characters/Deadly%20Wars",
    "stats": {
     "distance": 647
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "xuma",
    "found": true,
    "name": "Xuma",
    "level": 624,
-   "last_online": "about 16 hours ago",
+   "last_online": "about 17 hours ago",
    "born": "2016-09-12",
-   "profile_url": "https://www.rucoyonline.com/characters/Xuma"
+   "profile_url": "https://www.rucoyonline.com/characters/Xuma",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "fallen kaveira",
    "found": true,
    "name": "Fallen Kaveira",
    "level": 619,
-   "last_online": "5 minutes ago",
+   "last_online": "about 2 hours ago",
    "born": "2021-11-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Fallen%20Kaveira"
+   "profile_url": "https://www.rucoyonline.com/characters/Fallen%20Kaveira",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Krolikowa",
@@ -885,7 +936,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/X%20Czarny%20Feniks%20X",
    "last_online": "5 days ago",
    "born": "2023-11-27",
-   "profile_url": "https://www.rucoyonline.com/characters/Krolikowa"
+   "profile_url": "https://www.rucoyonline.com/characters/Krolikowa",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "archer bandi",
@@ -894,13 +946,14 @@
    "level": 616,
    "guild": "Mpgrs",
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
-   "last_online": "about 4 hours ago",
+   "last_online": "23 minutes ago",
    "born": "2021-06-29",
    "profile_url": "https://www.rucoyonline.com/characters/Abyssalbow",
    "stats": {
     "distance": 605
    },
-   "stats_updated": "2026-12-04T12:45:07+00:00"
+   "stats_updated": "2026-12-04T12:45:07+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "dmitryz il",
@@ -909,7 +962,8 @@
    "level": 613,
    "last_online": "8 months ago",
    "born": "2016-11-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Fallenik%20Eu%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Fallenik%20Eu%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "ad yok",
@@ -918,13 +972,14 @@
    "level": 612,
    "guild": "Valinor",
    "guild_url": "https://www.rucoyonline.com/guild/Valinor",
-   "last_online": "about 3 hours ago",
+   "last_online": "about 4 hours ago",
    "born": "2024-01-10",
    "profile_url": "https://www.rucoyonline.com/characters/Ayzex%20Grs",
    "stats": {
     "distance": 560
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "lordship bos",
@@ -933,7 +988,7 @@
    "level": 612,
    "guild": "Not The End",
    "guild_url": "https://www.rucoyonline.com/guild/Not%20The%20End",
-   "last_online": "about 13 hours ago",
+   "last_online": "about 15 hours ago",
    "born": "2020-05-07",
    "profile_url": "https://www.rucoyonline.com/characters/Lordship%20Bos",
    "stats": {
@@ -945,13 +1000,25 @@
    "stats_updated": "2026-11-29T19:52:56+00:00"
   },
   {
+   "query": "zahen grs",
+   "found": true,
+   "name": "Zahen Grs",
+   "level": 612,
+   "guild": "Victory Of The Knights",
+   "guild_url": "https://www.rucoyonline.com/guild/Victory%20Of%20The%20Knights",
+   "last_online": "34 minutes ago",
+   "born": "2020-08-18",
+   "profile_url": "https://www.rucoyonline.com/characters/Zahen%20Grs",
+   "stats_note": "highscores could not be loaded, will retry next update"
+  },
+  {
    "query": "social farm",
    "found": true,
    "name": "Lovedesire",
    "level": 611,
    "guild": "Valorous",
    "guild_url": "https://www.rucoyonline.com/guild/Valorous",
-   "last_online": "about 6 hours ago",
+   "last_online": "currently online",
    "born": "2023-08-12",
    "profile_url": "https://www.rucoyonline.com/characters/Lovedesire",
    "stats": {
@@ -963,31 +1030,21 @@
    "stats_updated": "2026-12-01T13:59:23+00:00"
   },
   {
-   "query": "zahen grs",
-   "found": true,
-   "name": "Zahen Grs",
-   "level": 611,
-   "guild": "Victory Of The Knights",
-   "guild_url": "https://www.rucoyonline.com/guild/Victory%20Of%20The%20Knights",
-   "last_online": "currently online",
-   "born": "2020-08-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Zahen%20Grs"
-  },
-  {
    "query": "Blood lord ex",
    "found": true,
    "name": "Blood Lord Ex",
    "level": 610,
    "guild": "Saints Of The Games",
    "guild_url": "https://www.rucoyonline.com/guild/Saints%20Of%20The%20Games",
-   "last_online": "about 12 hours ago",
+   "last_online": "about 13 hours ago",
    "born": "2021-07-28",
    "profile_url": "https://www.rucoyonline.com/characters/Blood%20Lord%20Ex",
    "stats": {
     "magic": 618,
     "defense": 626
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "burnt ach kaash",
@@ -998,7 +1055,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Spiritual%20Journey",
    "last_online": "currently online",
    "born": "2020-04-12",
-   "profile_url": "https://www.rucoyonline.com/characters/Burnt%20Ach%20Kaash"
+   "profile_url": "https://www.rucoyonline.com/characters/Burnt%20Ach%20Kaash",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mini xl blaze",
@@ -1009,7 +1067,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Lutawhui%20Klik",
    "last_online": "about 1 month ago",
    "born": "2017-06-15",
-   "profile_url": "https://www.rucoyonline.com/characters/Lhk%20Jxanko"
+   "profile_url": "https://www.rucoyonline.com/characters/Lhk%20Jxanko",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "something hated",
@@ -1025,7 +1084,8 @@
     "magic": 731,
     "defense": 626
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "josepeka",
@@ -1034,9 +1094,10 @@
    "level": 608,
    "guild": "Zodiac Catalyst",
    "guild_url": "https://www.rucoyonline.com/guild/Zodiac%20Catalyst",
-   "last_online": "about 13 hours ago",
+   "last_online": "about 15 hours ago",
    "born": "2025-03-31",
-   "profile_url": "https://www.rucoyonline.com/characters/Josepeka"
+   "profile_url": "https://www.rucoyonline.com/characters/Josepeka",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "adas il fire",
@@ -1045,7 +1106,7 @@
    "level": 608,
    "guild": "Beautiful Disasters",
    "guild_url": "https://www.rucoyonline.com/guild/Beautiful%20Disasters",
-   "last_online": "about 10 hours ago",
+   "last_online": "currently online",
    "born": "2017-04-22",
    "profile_url": "https://www.rucoyonline.com/characters/Kaizen%20The%20Pimp",
    "stats": {
@@ -1065,7 +1126,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Reavers",
    "last_online": "2 days ago",
    "born": "2020-01-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Pinguim%20Chaos"
+   "profile_url": "https://www.rucoyonline.com/characters/Pinguim%20Chaos",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "qpercivald",
@@ -1092,18 +1154,37 @@
    "guild_url": "https://www.rucoyonline.com/guild/Divine",
    "last_online": "14 days ago",
    "born": "2020-02-27",
-   "profile_url": "https://www.rucoyonline.com/characters/Rozjeb%20The%20Goat"
+   "profile_url": "https://www.rucoyonline.com/characters/Rozjeb%20The%20Goat",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Gx Slasher",
    "found": true,
    "name": "Jumo Gx",
-   "level": 599,
+   "level": 600,
    "guild": "Lotus",
    "guild_url": "https://www.rucoyonline.com/guild/Lotus",
-   "last_online": "currently online",
+   "last_online": "29 minutes ago",
    "born": "2025-02-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Jumo%20Gx"
+   "profile_url": "https://www.rucoyonline.com/characters/Jumo%20Gx",
+   "stats_note": "highscores could not be loaded, will retry next update"
+  },
+  {
+   "query": "Lwdbf",
+   "found": true,
+   "name": "Lastt Knight",
+   "level": 599,
+   "guild": "Vanguard Eternal Realm",
+   "guild_url": "https://www.rucoyonline.com/guild/Vanguard%20Eternal%20Realm",
+   "last_online": "about 2 hours ago",
+   "born": "2023-07-27",
+   "profile_url": "https://www.rucoyonline.com/characters/Lastt%20Knight",
+   "stats": {
+    "melee": 608,
+    "defense": 539
+   },
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "rxndom",
@@ -1119,7 +1200,8 @@
     "distance": 618,
     "defense": 558
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "fiery the guppy",
@@ -1128,7 +1210,7 @@
    "level": 596,
    "guild": "Death Row",
    "guild_url": "https://www.rucoyonline.com/guild/Death%20Row",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 4 hours ago",
    "born": "2016-12-30",
    "profile_url": "https://www.rucoyonline.com/characters/Il%20Enkidu",
    "stats": {
@@ -1140,37 +1222,22 @@
    "stats_updated": "2026-11-29T10:04:23+00:00"
   },
   {
-   "query": "Lwdbf",
-   "name": "Lastt Knight",
-   "found": true,
-   "profile_url": "https://www.rucoyonline.com/characters/Lwdbf",
-   "level": 596,
-   "guild": "Vanguard Eternal Realm",
-   "guild_url": "https://www.rucoyonline.com/guild/Vanguard%20Eternal%20Realm",
-   "last_online": "about 2 hours ago",
-   "born": "2023-07-27",
-   "stats": {
-    "melee": 608,
-    "defense": 539
-   },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
-  },
-  {
    "query": "xl kach xl",
    "found": true,
    "name": "Xl Kach Xl",
    "level": 596,
    "guild": "Lycoris Flowers",
    "guild_url": "https://www.rucoyonline.com/guild/Lycoris%20Flowers",
-   "last_online": "currently online",
+   "last_online": "12 minutes ago",
    "born": "2023-11-16",
-   "profile_url": "https://www.rucoyonline.com/characters/Xl%20Kach%20Xl"
+   "profile_url": "https://www.rucoyonline.com/characters/Xl%20Kach%20Xl",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "yoshiki wizard",
    "found": true,
    "name": "Yoshiki Wizard",
-   "level": 594,
+   "level": 595,
    "guild": "Non Player Characters",
    "guild_url": "https://www.rucoyonline.com/guild/Non%20Player%20Characters",
    "last_online": "currently online",
@@ -1191,9 +1258,10 @@
    "level": 593,
    "guild": "Camorra",
    "guild_url": "https://www.rucoyonline.com/guild/Camorra",
-   "last_online": "7 minutes ago",
+   "last_online": "about 1 hour ago",
    "born": "2018-10-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Kjadxc"
+   "profile_url": "https://www.rucoyonline.com/characters/Kjadxc",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "you got haramed",
@@ -1204,7 +1272,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Divine",
    "last_online": "4 days ago",
    "born": "2021-04-21",
-   "profile_url": "https://www.rucoyonline.com/characters/You%20Got%20Haramed"
+   "profile_url": "https://www.rucoyonline.com/characters/You%20Got%20Haramed",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "infernxl zoro",
@@ -1213,9 +1282,10 @@
    "level": 591,
    "guild": "Valinor",
    "guild_url": "https://www.rucoyonline.com/guild/Valinor",
-   "last_online": "16 minutes ago",
+   "last_online": "22 minutes ago",
    "born": "2019-11-03",
-   "profile_url": "https://www.rucoyonline.com/characters/Infernxl%20Zoro"
+   "profile_url": "https://www.rucoyonline.com/characters/Infernxl%20Zoro",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Gersonrome",
@@ -1224,14 +1294,15 @@
    "level": 588,
    "guild": "The Empire Of Shadows",
    "guild_url": "https://www.rucoyonline.com/guild/The%20Empire%20Of%20Shadows",
-   "last_online": "about 15 hours ago",
+   "last_online": "about 17 hours ago",
    "born": "2022-12-13",
    "profile_url": "https://www.rucoyonline.com/characters/Rome%20Vendetta",
    "stats": {
     "distance": 643,
     "defense": 556
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "twix bdjl",
@@ -1247,7 +1318,8 @@
     "distance": 684,
     "defense": 581
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "gw chomper",
@@ -1258,7 +1330,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Valinor",
    "last_online": "7 days ago",
    "born": "2017-09-16",
-   "profile_url": "https://www.rucoyonline.com/characters/Lxcki"
+   "profile_url": "https://www.rucoyonline.com/characters/Lxcki",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "the end wand",
@@ -1269,7 +1342,20 @@
    "guild_url": "https://www.rucoyonline.com/guild/Not%20The%20End",
    "last_online": "6 days ago",
    "born": "2020-08-07",
-   "profile_url": "https://www.rucoyonline.com/characters/The%20End%20Wand"
+   "profile_url": "https://www.rucoyonline.com/characters/The%20End%20Wand",
+   "stats_note": "highscores could not be loaded, will retry next update"
+  },
+  {
+   "query": "mxmas il blue",
+   "found": true,
+   "name": "Forever Knightz",
+   "level": 581,
+   "guild": "Forevers",
+   "guild_url": "https://www.rucoyonline.com/guild/Forevers",
+   "last_online": "currently online",
+   "born": "2025-01-01",
+   "profile_url": "https://www.rucoyonline.com/characters/Forever%20Knightz",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "holy smokez",
@@ -1280,27 +1366,18 @@
    "guild_url": "https://www.rucoyonline.com/guild/Beautiful%20Disasters",
    "last_online": "currently online",
    "born": "2020-11-04",
-   "profile_url": "https://www.rucoyonline.com/characters/Jsb%20Il"
-  },
-  {
-   "query": "mxmas il blue",
-   "found": true,
-   "name": "Forever Knightz",
-   "level": 580,
-   "guild": "Forevers",
-   "guild_url": "https://www.rucoyonline.com/guild/Forevers",
-   "last_online": "currently online",
-   "born": "2025-01-01",
-   "profile_url": "https://www.rucoyonline.com/characters/Forever%20Knightz"
+   "profile_url": "https://www.rucoyonline.com/characters/Jsb%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "gruby bezi",
    "found": true,
    "name": "Gruby Bezi",
    "level": 580,
-   "last_online": "about 20 hours ago",
+   "last_online": "about 21 hours ago",
    "born": "2021-07-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Gruby%20Bezi"
+   "profile_url": "https://www.rucoyonline.com/characters/Gruby%20Bezi",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "bo atentado",
@@ -1309,7 +1386,7 @@
    "level": 580,
    "guild": "Fxck All",
    "guild_url": "https://www.rucoyonline.com/guild/Fxck%20All",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 3 hours ago",
    "born": "2020-04-20",
    "profile_url": "https://www.rucoyonline.com/characters/Nooobziinho",
    "stats": {
@@ -1327,9 +1404,10 @@
    "level": 578,
    "guild": "Show Must Go On",
    "guild_url": "https://www.rucoyonline.com/guild/Show%20Must%20Go%20On",
-   "last_online": "about 4 hours ago",
+   "last_online": "currently online",
    "born": "2025-03-29",
-   "profile_url": "https://www.rucoyonline.com/characters/Dobry%20Dzieciak"
+   "profile_url": "https://www.rucoyonline.com/characters/Dobry%20Dzieciak",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "tu qbxz",
@@ -1344,7 +1422,8 @@
    "stats": {
     "magic": 617
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "atkking",
@@ -1355,14 +1434,15 @@
    "guild_url": "https://www.rucoyonline.com/guild/Valinor",
    "last_online": "9 days ago",
    "born": "2021-09-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Atkking"
+   "profile_url": "https://www.rucoyonline.com/characters/Atkking",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "sj vaelherion",
    "found": true,
    "name": "Sd Stoneseats",
    "level": 573,
-   "last_online": "about 7 hours ago",
+   "last_online": "about 9 hours ago",
    "born": "2019-01-08",
    "profile_url": "https://www.rucoyonline.com/characters/Sd%20Stoneseats",
    "stats": {
@@ -1380,7 +1460,8 @@
    "level": 573,
    "last_online": "about 1 month ago",
    "born": "2019-07-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Vanilapvp"
+   "profile_url": "https://www.rucoyonline.com/characters/Vanilapvp",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mommy chocolat",
@@ -1389,22 +1470,24 @@
    "level": 572,
    "guild": "Baguette Online",
    "guild_url": "https://www.rucoyonline.com/guild/Baguette%20Online",
-   "last_online": "26 minutes ago",
+   "last_online": "currently online",
    "born": "2022-03-29",
    "profile_url": "https://www.rucoyonline.com/characters/Mommy%20Chocolat",
    "stats": {
     "melee": 620
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Taca di longe",
    "found": true,
    "name": "Taca Di Longe",
    "level": 572,
-   "last_online": "about 2 hours ago",
+   "last_online": "about 3 hours ago",
    "born": "2025-02-07",
-   "profile_url": "https://www.rucoyonline.com/characters/Taca%20Di%20Longe"
+   "profile_url": "https://www.rucoyonline.com/characters/Taca%20Di%20Longe",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Hexa Il",
@@ -1413,9 +1496,10 @@
    "level": 571,
    "guild": "Drakmor",
    "guild_url": "https://www.rucoyonline.com/guild/Drakmor",
-   "last_online": "about 21 hours ago",
+   "last_online": "about 1 hour ago",
    "born": "2021-08-24",
-   "profile_url": "https://www.rucoyonline.com/characters/Fnck%20Putin"
+   "profile_url": "https://www.rucoyonline.com/characters/Fnck%20Putin",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Jeksdns",
@@ -1430,7 +1514,8 @@
    "stats": {
     "distance": 664
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "zero ilord",
@@ -1439,7 +1524,7 @@
    "level": 570,
    "guild": "Spiritual Journey",
    "guild_url": "https://www.rucoyonline.com/guild/Spiritual%20Journey",
-   "last_online": "currently online",
+   "last_online": "about 1 hour ago",
    "born": "2023-05-31",
    "profile_url": "https://www.rucoyonline.com/characters/Sj%20Spooderman",
    "stats": {
@@ -1463,7 +1548,8 @@
    "stats": {
     "magic": 602
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mythical bth",
@@ -1474,7 +1560,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Wizard",
    "last_online": "currently online",
    "born": "2021-09-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Qin%20Shi%20Hxang"
+   "profile_url": "https://www.rucoyonline.com/characters/Qin%20Shi%20Hxang",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Elf Vetto",
@@ -1489,7 +1576,8 @@
    "stats": {
     "melee": 570
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "immortal potato",
@@ -1498,7 +1586,7 @@
    "level": 566,
    "guild": "Mythological",
    "guild_url": "https://www.rucoyonline.com/guild/Mythological",
-   "last_online": "about 20 hours ago",
+   "last_online": "about 21 hours ago",
    "born": "2023-11-30",
    "profile_url": "https://www.rucoyonline.com/characters/Myth%20Lossless",
    "stats": {
@@ -1516,9 +1604,10 @@
    "level": 564,
    "guild": "Kartel De Los Serdos",
    "guild_url": "https://www.rucoyonline.com/guild/Kartel%20De%20Los%20Serdos",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 4 hours ago",
    "born": "2021-07-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Lil%20Cat%20Gallito"
+   "profile_url": "https://www.rucoyonline.com/characters/Lil%20Cat%20Gallito",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "uguraliasaf",
@@ -1527,7 +1616,8 @@
    "level": 564,
    "last_online": "15 days ago",
    "born": "2021-10-05",
-   "profile_url": "https://www.rucoyonline.com/characters/Uguraliasaf"
+   "profile_url": "https://www.rucoyonline.com/characters/Uguraliasaf",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "titan il racoy",
@@ -1536,7 +1626,7 @@
    "level": 563,
    "guild": "Rise Lith",
    "guild_url": "https://www.rucoyonline.com/guild/Rise%20Lith",
-   "last_online": "about 10 hours ago",
+   "last_online": "about 11 hours ago",
    "born": "2018-03-02",
    "profile_url": "https://www.rucoyonline.com/characters/Cxnvulsxd%20Xll",
    "stats": {
@@ -1552,9 +1642,10 @@
    "found": true,
    "name": "Farm Intruzik",
    "level": 563,
-   "last_online": "8 minutes ago",
+   "last_online": "36 minutes ago",
    "born": "2023-01-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Farm%20Intruzik"
+   "profile_url": "https://www.rucoyonline.com/characters/Farm%20Intruzik",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "cxdiciado",
@@ -1565,7 +1656,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Bind%20Souls",
    "last_online": "2 days ago",
    "born": "2017-01-23",
-   "profile_url": "https://www.rucoyonline.com/characters/Cxdiciado"
+   "profile_url": "https://www.rucoyonline.com/characters/Cxdiciado",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "toji gxmbino",
@@ -1574,9 +1666,10 @@
    "level": 560,
    "guild": "Cursed Nation",
    "guild_url": "https://www.rucoyonline.com/guild/Cursed%20Nation",
-   "last_online": "1 minute ago",
+   "last_online": "23 minutes ago",
    "born": "2021-06-25",
-   "profile_url": "https://www.rucoyonline.com/characters/Cursed%20Mommy"
+   "profile_url": "https://www.rucoyonline.com/characters/Cursed%20Mommy",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "cursed gambino",
@@ -1585,14 +1678,15 @@
    "level": 560,
    "last_online": "about 1 hour ago",
    "born": "2020-07-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Holy%20Mille"
+   "profile_url": "https://www.rucoyonline.com/characters/Holy%20Mille",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "vxzao",
    "found": true,
    "name": "Vxzao",
    "level": 559,
-   "last_online": "about 13 hours ago",
+   "last_online": "about 15 hours ago",
    "born": "2018-10-27",
    "profile_url": "https://www.rucoyonline.com/characters/Vxzao",
    "stats": {
@@ -1610,9 +1704,10 @@
    "level": 558,
    "guild": "Non Player Characters",
    "guild_url": "https://www.rucoyonline.com/guild/Non%20Player%20Characters",
-   "last_online": "about 20 hours ago",
+   "last_online": "about 22 hours ago",
    "born": "2020-12-11",
-   "profile_url": "https://www.rucoyonline.com/characters/Daevie"
+   "profile_url": "https://www.rucoyonline.com/characters/Daevie",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mahito rf",
@@ -1621,7 +1716,8 @@
    "level": 556,
    "last_online": "14 days ago",
    "born": "2022-08-25",
-   "profile_url": "https://www.rucoyonline.com/characters/Mxthaus"
+   "profile_url": "https://www.rucoyonline.com/characters/Mxthaus",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "applepenpinaple",
@@ -1630,7 +1726,7 @@
    "level": 555,
    "guild": "Lycoris Flowers",
    "guild_url": "https://www.rucoyonline.com/guild/Lycoris%20Flowers",
-   "last_online": "10 minutes ago",
+   "last_online": "currently online",
    "born": "2025-12-16",
    "profile_url": "https://www.rucoyonline.com/characters/Applepenpinaple",
    "stats": {
@@ -1638,7 +1734,8 @@
     "magic": 401,
     "defense": 434
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "xx rvng",
@@ -1647,13 +1744,14 @@
    "level": 553,
    "guild": "Non Player Characters",
    "guild_url": "https://www.rucoyonline.com/guild/Non%20Player%20Characters",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 1 hour ago",
    "born": "2023-04-24",
    "profile_url": "https://www.rucoyonline.com/characters/Not%20Mxgical%20Man",
    "stats": {
     "magic": 583
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "anka bs",
@@ -1664,7 +1762,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Camorra",
    "last_online": "about 9 hours ago",
    "born": "2021-04-01",
-   "profile_url": "https://www.rucoyonline.com/characters/Gamma%20Akano"
+   "profile_url": "https://www.rucoyonline.com/characters/Gamma%20Akano",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "rising ilord",
@@ -1673,9 +1772,10 @@
    "level": 549,
    "guild": "The Blood Lust",
    "guild_url": "https://www.rucoyonline.com/guild/The%20Blood%20Lust",
-   "last_online": "about 18 hours ago",
+   "last_online": "about 20 hours ago",
    "born": "2020-02-12",
-   "profile_url": "https://www.rucoyonline.com/characters/Rising%20Ilord"
+   "profile_url": "https://www.rucoyonline.com/characters/Rising%20Ilord",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "tu szymek",
@@ -1684,13 +1784,14 @@
    "level": 549,
    "guild": "Divine",
    "guild_url": "https://www.rucoyonline.com/guild/Divine",
-   "last_online": "about 14 hours ago",
+   "last_online": "about 16 hours ago",
    "born": "2023-02-02",
    "profile_url": "https://www.rucoyonline.com/characters/Tu%20Szymek",
    "stats": {
     "magic": 595
    },
-   "stats_updated": "2026-12-02T14:51:43+00:00"
+   "stats_updated": "2026-12-02T14:51:43+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "navia thighs",
@@ -1701,7 +1802,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Hautes%20Terres%20Illusoires",
    "last_online": "about 8 hours ago",
    "born": "2022-08-15",
-   "profile_url": "https://www.rucoyonline.com/characters/Navia%20Prime"
+   "profile_url": "https://www.rucoyonline.com/characters/Navia%20Prime",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "amg enjoyer",
@@ -1712,7 +1814,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Non%20Player%20Characters",
    "last_online": "23 days ago",
    "born": "2020-03-11",
-   "profile_url": "https://www.rucoyonline.com/characters/Amg%20Enjoyer"
+   "profile_url": "https://www.rucoyonline.com/characters/Amg%20Enjoyer",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "missawow",
@@ -1721,9 +1824,10 @@
    "level": 544,
    "guild": "Viltrum",
    "guild_url": "https://www.rucoyonline.com/guild/Viltrum",
-   "last_online": "about 6 hours ago",
+   "last_online": "about 8 hours ago",
    "born": "2023-07-09",
-   "profile_url": "https://www.rucoyonline.com/characters/Missawow"
+   "profile_url": "https://www.rucoyonline.com/characters/Missawow",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "krasivaya icy",
@@ -1732,9 +1836,10 @@
    "level": 542,
    "guild": "Non Player Characters",
    "guild_url": "https://www.rucoyonline.com/guild/Non%20Player%20Characters",
-   "last_online": "about 17 hours ago",
+   "last_online": "about 19 hours ago",
    "born": "2023-01-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Egoist%20Xl"
+   "profile_url": "https://www.rucoyonline.com/characters/Egoist%20Xl",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "erpuma",
@@ -1743,7 +1848,7 @@
    "level": 542,
    "guild": "Bande De Joyeux Loufoques",
    "guild_url": "https://www.rucoyonline.com/guild/Bande%20De%20Joyeux%20Loufoques",
-   "last_online": "about 1 hour ago",
+   "last_online": "about 3 hours ago",
    "born": "2022-02-06",
    "profile_url": "https://www.rucoyonline.com/characters/Erpuma",
    "stats": {
@@ -1759,9 +1864,22 @@
    "found": true,
    "name": "Cerberok",
    "level": 539,
-   "last_online": "about 4 hours ago",
+   "last_online": "about 6 hours ago",
    "born": "2022-09-02",
-   "profile_url": "https://www.rucoyonline.com/characters/Cerberok"
+   "profile_url": "https://www.rucoyonline.com/characters/Cerberok",
+   "stats_note": "highscores could not be loaded, will retry next update"
+  },
+  {
+   "query": "Fallen Kauagws",
+   "found": true,
+   "name": "Fallen Kauagws",
+   "level": 539,
+   "guild": "Spiritual Journey",
+   "guild_url": "https://www.rucoyonline.com/guild/Spiritual%20Journey",
+   "last_online": "about 14 hours ago",
+   "born": "2018-06-17",
+   "profile_url": "https://www.rucoyonline.com/characters/Fallen%20Kauagws",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "vcbno",
@@ -1770,7 +1888,7 @@
    "level": 538,
    "guild": "Not The End",
    "guild_url": "https://www.rucoyonline.com/guild/Not%20The%20End",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 4 hours ago",
    "born": "2024-07-18",
    "profile_url": "https://www.rucoyonline.com/characters/The%20End%20Ur%20Exp",
    "stats": {
@@ -1790,7 +1908,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Old%20Players",
    "last_online": "about 2 months ago",
    "born": "2016-10-29",
-   "profile_url": "https://www.rucoyonline.com/characters/Centaur%20Chiron"
+   "profile_url": "https://www.rucoyonline.com/characters/Centaur%20Chiron",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "edemtop",
@@ -1799,9 +1918,10 @@
    "level": 533,
    "guild": "Lotus",
    "guild_url": "https://www.rucoyonline.com/guild/Lotus",
-   "last_online": "20 minutes ago",
+   "last_online": "currently online",
    "born": "2022-06-16",
-   "profile_url": "https://www.rucoyonline.com/characters/Edemtop"
+   "profile_url": "https://www.rucoyonline.com/characters/Edemtop",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "le arrows of dp",
@@ -1810,7 +1930,7 @@
    "level": 532,
    "guild": "Victory Of The Knights",
    "guild_url": "https://www.rucoyonline.com/guild/Victory%20Of%20The%20Knights",
-   "last_online": "about 22 hours ago",
+   "last_online": "about 23 hours ago",
    "born": "2017-02-05",
    "profile_url": "https://www.rucoyonline.com/characters/Le%20Arrows%20Of%20Dp",
    "stats": {
@@ -1826,11 +1946,12 @@
    "found": true,
    "name": "Martis Mage",
    "level": 532,
-   "guild": "Evil Never Surrenders",
-   "guild_url": "https://www.rucoyonline.com/guild/Evil%20Never%20Surrenders",
+   "guild": "The Ancient Sword",
+   "guild_url": "https://www.rucoyonline.com/guild/The%20Ancient%20Sword",
    "last_online": "currently online",
    "born": "2023-03-07",
-   "profile_url": "https://www.rucoyonline.com/characters/Martis%20Mage"
+   "profile_url": "https://www.rucoyonline.com/characters/Martis%20Mage",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "im juan rls",
@@ -1839,9 +1960,10 @@
    "level": 530,
    "guild": "Cursed Nation",
    "guild_url": "https://www.rucoyonline.com/guild/Cursed%20Nation",
-   "last_online": "about 17 hours ago",
+   "last_online": "about 19 hours ago",
    "born": "2021-04-22",
-   "profile_url": "https://www.rucoyonline.com/characters/Im%20Juan%20Rls"
+   "profile_url": "https://www.rucoyonline.com/characters/Im%20Juan%20Rls",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Doom staff",
@@ -1852,7 +1974,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Struggle%20Endure%20Contend",
    "last_online": "6 days ago",
    "born": "2022-02-14",
-   "profile_url": "https://www.rucoyonline.com/characters/Fluffy%20Zuko"
+   "profile_url": "https://www.rucoyonline.com/characters/Fluffy%20Zuko",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Il Dxstance Il",
@@ -1861,13 +1984,14 @@
    "level": 529,
    "guild": "I Grinders I",
    "guild_url": "https://www.rucoyonline.com/guild/I%20Grinders%20I",
-   "last_online": "about 22 hours ago",
+   "last_online": "about 24 hours ago",
    "born": "2024-08-22",
    "profile_url": "https://www.rucoyonline.com/characters/Il%20Dxstance%20Grs",
    "stats": {
     "distance": 550
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "maels",
@@ -1878,7 +2002,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Non%20Player%20Characters",
    "last_online": "currently online",
    "born": "2017-01-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Maels"
+   "profile_url": "https://www.rucoyonline.com/characters/Maels",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "fatal mxge",
@@ -1911,7 +2036,8 @@
    "stats": {
     "melee": 524
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "xx cetin xx",
@@ -1920,9 +2046,10 @@
    "level": 525,
    "guild": "Victory Of The Knights",
    "guild_url": "https://www.rucoyonline.com/guild/Victory%20Of%20The%20Knights",
-   "last_online": "about 13 hours ago",
+   "last_online": "about 14 hours ago",
    "born": "2022-05-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Reaper%20Vtk"
+   "profile_url": "https://www.rucoyonline.com/characters/Reaper%20Vtk",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "princesa eoz",
@@ -1931,16 +2058,17 @@
    "level": 524,
    "guild": "Viltrum",
    "guild_url": "https://www.rucoyonline.com/guild/Viltrum",
-   "last_online": "about 1 hour ago",
+   "last_online": "about 2 hours ago",
    "born": "2018-05-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Princesa%20Eoz"
+   "profile_url": "https://www.rucoyonline.com/characters/Princesa%20Eoz",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "shibainux",
    "found": true,
    "name": "Shibainux",
    "level": 522,
-   "last_online": "about 6 hours ago",
+   "last_online": "currently online",
    "born": "2024-01-11",
    "profile_url": "https://www.rucoyonline.com/characters/Shibainux",
    "stats": {
@@ -1958,14 +2086,15 @@
    "level": 522,
    "guild": "Not The End",
    "guild_url": "https://www.rucoyonline.com/guild/Not%20The%20End",
-   "last_online": "1 day ago",
+   "last_online": "2 days ago",
    "born": "2021-07-29",
    "profile_url": "https://www.rucoyonline.com/characters/The%20End%20Perrson",
    "stats": {
     "magic": 622,
     "defense": 578
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Nizzal Kecee",
@@ -1974,9 +2103,10 @@
    "level": 521,
    "guild": "Lycoris Flowers",
    "guild_url": "https://www.rucoyonline.com/guild/Lycoris%20Flowers",
-   "last_online": "7 minutes ago",
+   "last_online": "currently online",
    "born": "2022-10-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Arlezs%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Arlezs%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "loli hika sz",
@@ -1985,7 +2115,7 @@
    "level": 520,
    "guild": "Dark Side Legion",
    "guild_url": "https://www.rucoyonline.com/guild/Dark%20Side%20Legion",
-   "last_online": "about 2 hours ago",
+   "last_online": "currently online",
    "born": "2024-09-26",
    "profile_url": "https://www.rucoyonline.com/characters/Ifingerpaint",
    "stats": {
@@ -2003,9 +2133,10 @@
    "level": 520,
    "guild": "Schizophrenia",
    "guild_url": "https://www.rucoyonline.com/guild/Schizophrenia",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 4 hours ago",
    "born": "2022-02-11",
-   "profile_url": "https://www.rucoyonline.com/characters/Misxaa"
+   "profile_url": "https://www.rucoyonline.com/characters/Misxaa",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "etakitu",
@@ -2014,7 +2145,8 @@
    "level": 516,
    "last_online": "11 days ago",
    "born": "2025-07-21",
-   "profile_url": "https://www.rucoyonline.com/characters/Etakitu"
+   "profile_url": "https://www.rucoyonline.com/characters/Etakitu",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Serapio Tilapio",
@@ -2023,7 +2155,8 @@
    "level": 514,
    "last_online": "6 months ago",
    "born": "2016-12-23",
-   "profile_url": "https://www.rucoyonline.com/characters/Rocapro%20Mpgr"
+   "profile_url": "https://www.rucoyonline.com/characters/Rocapro%20Mpgr",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "xll maximus xll",
@@ -2038,7 +2171,8 @@
    "stats": {
     "distance": 605
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "aordax",
@@ -2054,7 +2188,8 @@
     "magic": 580,
     "defense": 590
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "lv magic",
@@ -2063,7 +2198,8 @@
    "level": 512,
    "last_online": "2 days ago",
    "born": "2022-11-22",
-   "profile_url": "https://www.rucoyonline.com/characters/Goodwilll"
+   "profile_url": "https://www.rucoyonline.com/characters/Goodwilll",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "kevlarich",
@@ -2074,7 +2210,20 @@
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
    "last_online": "about 17 hours ago",
    "born": "2019-04-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Kevlarich"
+   "profile_url": "https://www.rucoyonline.com/characters/Kevlarich",
+   "stats_note": "highscores could not be loaded, will retry next update"
+  },
+  {
+   "query": "Scrapper Il",
+   "found": true,
+   "name": "Scrapper Il",
+   "level": 512,
+   "guild": "Gods Of Resurrection",
+   "guild_url": "https://www.rucoyonline.com/guild/Gods%20Of%20Resurrection",
+   "last_online": "7 days ago",
+   "born": "2019-03-22",
+   "profile_url": "https://www.rucoyonline.com/characters/Scrapper%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "loa celestial",
@@ -2083,7 +2232,8 @@
    "level": 511,
    "last_online": "15 days ago",
    "born": "2016-12-27",
-   "profile_url": "https://www.rucoyonline.com/characters/Loa%20Celestial"
+   "profile_url": "https://www.rucoyonline.com/characters/Loa%20Celestial",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Elandso",
@@ -2092,7 +2242,8 @@
    "level": 511,
    "last_online": "6 months ago",
    "born": "2025-03-15",
-   "profile_url": "https://www.rucoyonline.com/characters/Sniper%20Pato"
+   "profile_url": "https://www.rucoyonline.com/characters/Sniper%20Pato",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "xx lowkey",
@@ -2119,7 +2270,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Non%20Player%20Characters",
    "last_online": "24 days ago",
    "born": "2023-07-04",
-   "profile_url": "https://www.rucoyonline.com/characters/Gold%20Era"
+   "profile_url": "https://www.rucoyonline.com/characters/Gold%20Era",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Brutale Gxmbino",
@@ -2128,9 +2280,10 @@
    "level": 509,
    "guild": "Viltrum",
    "guild_url": "https://www.rucoyonline.com/guild/Viltrum",
-   "last_online": "about 10 hours ago",
+   "last_online": "about 11 hours ago",
    "born": "2021-11-09",
-   "profile_url": "https://www.rucoyonline.com/characters/Brutale%20Gxmbino"
+   "profile_url": "https://www.rucoyonline.com/characters/Brutale%20Gxmbino",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mad nub",
@@ -2139,7 +2292,8 @@
    "level": 507,
    "last_online": "4 months ago",
    "born": "2017-05-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Mad%20Nub"
+   "profile_url": "https://www.rucoyonline.com/characters/Mad%20Nub",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "wiggle moo moo",
@@ -2150,7 +2304,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Ninjas%20Reunited",
    "last_online": "30 days ago",
    "born": "2018-01-16",
-   "profile_url": "https://www.rucoyonline.com/characters/Wiggle%20Moo%20Moo"
+   "profile_url": "https://www.rucoyonline.com/characters/Wiggle%20Moo%20Moo",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "itarim froz",
@@ -2159,9 +2314,10 @@
    "level": 505,
    "guild": "Z The Bastards Z",
    "guild_url": "https://www.rucoyonline.com/guild/Z%20The%20Bastards%20Z",
-   "last_online": "about 7 hours ago",
+   "last_online": "about 8 hours ago",
    "born": "2023-01-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Tbz%20Faceless"
+   "profile_url": "https://www.rucoyonline.com/characters/Tbz%20Faceless",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "npc potoke",
@@ -2204,7 +2360,8 @@
    "level": 501,
    "last_online": "2 days ago",
    "born": "2023-07-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Globus%20Sila"
+   "profile_url": "https://www.rucoyonline.com/characters/Globus%20Sila",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "karozu",
@@ -2213,9 +2370,10 @@
    "level": 501,
    "guild": "Los Guardias Reales",
    "guild_url": "https://www.rucoyonline.com/guild/Los%20Guardias%20Reales",
-   "last_online": "about 6 hours ago",
+   "last_online": "about 7 hours ago",
    "born": "2020-05-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Karozu"
+   "profile_url": "https://www.rucoyonline.com/characters/Karozu",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mstitell",
@@ -2224,9 +2382,10 @@
    "level": 501,
    "guild": "Bande De Joyeux Loufoques",
    "guild_url": "https://www.rucoyonline.com/guild/Bande%20De%20Joyeux%20Loufoques",
-   "last_online": "about 11 hours ago",
+   "last_online": "about 13 hours ago",
    "born": "2025-03-27",
-   "profile_url": "https://www.rucoyonline.com/characters/Mstitell"
+   "profile_url": "https://www.rucoyonline.com/characters/Mstitell",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "bulog ld",
@@ -2235,7 +2394,8 @@
    "level": 500,
    "last_online": "11 days ago",
    "born": "2023-12-27",
-   "profile_url": "https://www.rucoyonline.com/characters/Ashos%20Gt"
+   "profile_url": "https://www.rucoyonline.com/characters/Ashos%20Gt",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "old magician",
@@ -2244,9 +2404,10 @@
    "level": 500,
    "guild": "The Empire Of Shadows",
    "guild_url": "https://www.rucoyonline.com/guild/The%20Empire%20Of%20Shadows",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 1 hour ago",
    "born": "2023-10-15",
-   "profile_url": "https://www.rucoyonline.com/characters/Old%20Magician"
+   "profile_url": "https://www.rucoyonline.com/characters/Old%20Magician",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "night of bow",
@@ -2255,13 +2416,14 @@
    "level": 499,
    "guild": "Forget",
    "guild_url": "https://www.rucoyonline.com/guild/Forget",
-   "last_online": "25 minutes ago",
+   "last_online": "about 2 hours ago",
    "born": "2023-06-17",
    "profile_url": "https://www.rucoyonline.com/characters/Tgr%20Hates%20You",
    "stats": {
     "distance": 572
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Whest xavy",
@@ -2270,9 +2432,10 @@
    "level": 499,
    "guild": "Viltrum",
    "guild_url": "https://www.rucoyonline.com/guild/Viltrum",
-   "last_online": "about 8 hours ago",
+   "last_online": "about 10 hours ago",
    "born": "2020-05-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Whest%20Xavy"
+   "profile_url": "https://www.rucoyonline.com/characters/Whest%20Xavy",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "qrency",
@@ -2285,7 +2448,8 @@
    "stats": {
     "distance": 513
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Tr Anarchy Tr",
@@ -2294,7 +2458,8 @@
    "level": 496,
    "last_online": "about 2 months ago",
    "born": "2025-02-14",
-   "profile_url": "https://www.rucoyonline.com/characters/Onetwoone"
+   "profile_url": "https://www.rucoyonline.com/characters/Onetwoone",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Suffocator",
@@ -2303,7 +2468,8 @@
    "level": 495,
    "last_online": "25 days ago",
    "born": "2024-12-05",
-   "profile_url": "https://www.rucoyonline.com/characters/Suffocator"
+   "profile_url": "https://www.rucoyonline.com/characters/Suffocator",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "sxwer lts",
@@ -2312,7 +2478,8 @@
    "level": 493,
    "last_online": "4 months ago",
    "born": "2020-05-25",
-   "profile_url": "https://www.rucoyonline.com/characters/Yellow%20Papuas"
+   "profile_url": "https://www.rucoyonline.com/characters/Yellow%20Papuas",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "aloz vn",
@@ -2321,9 +2488,10 @@
    "level": 492,
    "guild": "Charybdis",
    "guild_url": "https://www.rucoyonline.com/guild/Charybdis",
-   "last_online": "1 day ago",
+   "last_online": "16 minutes ago",
    "born": "2020-11-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Aloz%20Vn"
+   "profile_url": "https://www.rucoyonline.com/characters/Aloz%20Vn",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "njgjhh",
@@ -2332,7 +2500,8 @@
    "level": 492,
    "last_online": "3 months ago",
    "born": "2020-12-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Njgjhh"
+   "profile_url": "https://www.rucoyonline.com/characters/Njgjhh",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "pyro tenz",
@@ -2343,7 +2512,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Turkiye",
    "last_online": "about 1 month ago",
    "born": "2020-12-27",
-   "profile_url": "https://www.rucoyonline.com/characters/Xhenope%20Tr"
+   "profile_url": "https://www.rucoyonline.com/characters/Xhenope%20Tr",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "bxrn too die",
@@ -2368,9 +2538,10 @@
    "level": 490,
    "guild": "Victory Of The Knights",
    "guild_url": "https://www.rucoyonline.com/guild/Victory%20Of%20The%20Knights",
-   "last_online": "about 4 hours ago",
+   "last_online": "about 6 hours ago",
    "born": "2021-02-07",
-   "profile_url": "https://www.rucoyonline.com/characters/Imparator%20Yt"
+   "profile_url": "https://www.rucoyonline.com/characters/Imparator%20Yt",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "idjfjfffuuufufu",
@@ -2397,7 +2568,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Unstoppable",
    "last_online": "15 days ago",
    "born": "2023-09-19",
-   "profile_url": "https://www.rucoyonline.com/characters/Xo%20Kapio%20Utp"
+   "profile_url": "https://www.rucoyonline.com/characters/Xo%20Kapio%20Utp",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "el matadore vl",
@@ -2408,7 +2580,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Anarchy",
    "last_online": "about 1 hour ago",
    "born": "2023-11-16",
-   "profile_url": "https://www.rucoyonline.com/characters/Sir%20Kaizuuu"
+   "profile_url": "https://www.rucoyonline.com/characters/Sir%20Kaizuuu",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "negromancer il",
@@ -2417,9 +2590,10 @@
    "level": 482,
    "guild": "Death Row",
    "guild_url": "https://www.rucoyonline.com/guild/Death%20Row",
-   "last_online": "about 5 hours ago",
+   "last_online": "about 7 hours ago",
    "born": "2017-07-27",
-   "profile_url": "https://www.rucoyonline.com/characters/Negromancer%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Negromancer%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "the lil guy",
@@ -2448,7 +2622,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Baguette%20Online",
    "last_online": "5 days ago",
    "born": "2023-05-11",
-   "profile_url": "https://www.rucoyonline.com/characters/Calamity%20Eater"
+   "profile_url": "https://www.rucoyonline.com/characters/Calamity%20Eater",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "farm fury",
@@ -2457,7 +2632,8 @@
    "level": 480,
    "last_online": "3 months ago",
    "born": "2022-04-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Farm%20Fury"
+   "profile_url": "https://www.rucoyonline.com/characters/Farm%20Fury",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Oliverofficial",
@@ -2466,9 +2642,10 @@
    "level": 480,
    "guild": "Non Player Characters",
    "guild_url": "https://www.rucoyonline.com/guild/Non%20Player%20Characters",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 3 hours ago",
    "born": "2025-01-04",
-   "profile_url": "https://www.rucoyonline.com/characters/Oliverofficial"
+   "profile_url": "https://www.rucoyonline.com/characters/Oliverofficial",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "pani nikt",
@@ -2477,7 +2654,7 @@
    "level": 479,
    "guild": "X Czarny Feniks X",
    "guild_url": "https://www.rucoyonline.com/guild/X%20Czarny%20Feniks%20X",
-   "last_online": "21 minutes ago",
+   "last_online": "about 2 hours ago",
    "born": "2025-08-07",
    "profile_url": "https://www.rucoyonline.com/characters/Kredi%20Feniks",
    "stats": {
@@ -2495,9 +2672,10 @@
    "level": 479,
    "guild": "Mpgrs",
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 4 hours ago",
    "born": "2024-10-12",
-   "profile_url": "https://www.rucoyonline.com/characters/Pinheira%20Df"
+   "profile_url": "https://www.rucoyonline.com/characters/Pinheira%20Df",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "benbaris",
@@ -2510,7 +2688,8 @@
    "stats": {
     "melee": 553
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Qts Alecrity",
@@ -2519,7 +2698,8 @@
    "level": 476,
    "last_online": "over 1 year ago",
    "born": "2017-09-11",
-   "profile_url": "https://www.rucoyonline.com/characters/Qts%20Alecrity"
+   "profile_url": "https://www.rucoyonline.com/characters/Qts%20Alecrity",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "dark tnd",
@@ -2528,13 +2708,14 @@
    "level": 475,
    "guild": "Mpgrs",
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
-   "last_online": "currently online",
+   "last_online": "22 minutes ago",
    "born": "2025-05-08",
    "profile_url": "https://www.rucoyonline.com/characters/Dark%20Tnd",
    "stats": {
     "magic": 503
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Il Farlorn Il",
@@ -2543,7 +2724,8 @@
    "level": 475,
    "last_online": "4 days ago",
    "born": "2023-10-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Il%20Farlorn%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Il%20Farlorn%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "The god lucas",
@@ -2552,7 +2734,8 @@
    "level": 474,
    "last_online": "18 days ago",
    "born": "2020-04-25",
-   "profile_url": "https://www.rucoyonline.com/characters/The%20God%20Lucas"
+   "profile_url": "https://www.rucoyonline.com/characters/The%20God%20Lucas",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "jhsnnd",
@@ -2561,9 +2744,10 @@
    "level": 473,
    "guild": "The Blood Lust",
    "guild_url": "https://www.rucoyonline.com/guild/The%20Blood%20Lust",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 4 hours ago",
    "born": "2022-10-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Jhsnnd"
+   "profile_url": "https://www.rucoyonline.com/characters/Jhsnnd",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Killerdek",
@@ -2574,7 +2758,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Secret%20Organization",
    "last_online": "8 days ago",
    "born": "2019-04-23",
-   "profile_url": "https://www.rucoyonline.com/characters/Killerdek"
+   "profile_url": "https://www.rucoyonline.com/characters/Killerdek",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "laksmi",
@@ -2583,9 +2768,10 @@
    "level": 473,
    "guild": "War Or Development",
    "guild_url": "https://www.rucoyonline.com/guild/War%20Or%20Development",
-   "last_online": "about 17 hours ago",
+   "last_online": "about 18 hours ago",
    "born": "2024-03-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Laksmi"
+   "profile_url": "https://www.rucoyonline.com/characters/Laksmi",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "ysukami",
@@ -2596,7 +2782,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Moonlightxz",
    "last_online": "7 days ago",
    "born": "2022-12-31",
-   "profile_url": "https://www.rucoyonline.com/characters/Riiicardin"
+   "profile_url": "https://www.rucoyonline.com/characters/Riiicardin",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "yoriichi bth",
@@ -2623,16 +2810,18 @@
    "level": 471,
    "last_online": "2 months ago",
    "born": "2021-03-09",
-   "profile_url": "https://www.rucoyonline.com/characters/Viltrum%20Racist"
+   "profile_url": "https://www.rucoyonline.com/characters/Viltrum%20Racist",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "fu fi",
    "found": true,
    "name": "Fu Fi",
    "level": 470,
-   "last_online": "13 minutes ago",
+   "last_online": "26 minutes ago",
    "born": "2021-05-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Fu%20Fi"
+   "profile_url": "https://www.rucoyonline.com/characters/Fu%20Fi",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Slap Jack",
@@ -2643,7 +2832,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Creation%20Epic",
    "last_online": "2 days ago",
    "born": "2023-02-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Slap%20Jack"
+   "profile_url": "https://www.rucoyonline.com/characters/Slap%20Jack",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "dwightschrut",
@@ -2652,16 +2842,18 @@
    "level": 468,
    "last_online": "3 days ago",
    "born": "2021-06-06",
-   "profile_url": "https://www.rucoyonline.com/characters/Dwightschrut"
+   "profile_url": "https://www.rucoyonline.com/characters/Dwightschrut",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "bamboo panda",
    "found": true,
    "name": "Bamboo Panda",
    "level": 466,
-   "last_online": "about 5 hours ago",
+   "last_online": "about 6 hours ago",
    "born": "2018-10-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Bamboo%20Panda"
+   "profile_url": "https://www.rucoyonline.com/characters/Bamboo%20Panda",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "dark king gg",
@@ -2670,9 +2862,10 @@
    "level": 463,
    "guild": "Victory Of The Knights",
    "guild_url": "https://www.rucoyonline.com/guild/Victory%20Of%20The%20Knights",
-   "last_online": "currently online",
+   "last_online": "15 minutes ago",
    "born": "2021-08-31",
-   "profile_url": "https://www.rucoyonline.com/characters/Dark%20King%20Gg"
+   "profile_url": "https://www.rucoyonline.com/characters/Dark%20King%20Gg",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "tui hellsing",
@@ -2681,9 +2874,10 @@
    "level": 462,
    "guild": "Gods Of Dark",
    "guild_url": "https://www.rucoyonline.com/guild/Gods%20Of%20Dark",
-   "last_online": "2 days ago",
+   "last_online": "3 days ago",
    "born": "2024-08-16",
-   "profile_url": "https://www.rucoyonline.com/characters/Tui%20Hellsing"
+   "profile_url": "https://www.rucoyonline.com/characters/Tui%20Hellsing",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "ysqlevrai",
@@ -2692,7 +2886,7 @@
    "level": 461,
    "guild": "Beautiful Disasters",
    "guild_url": "https://www.rucoyonline.com/guild/Beautiful%20Disasters",
-   "last_online": "about 3 hours ago",
+   "last_online": "about 5 hours ago",
    "born": "2022-11-02",
    "profile_url": "https://www.rucoyonline.com/characters/Ysqlevrai",
    "stats": {
@@ -2710,7 +2904,8 @@
    "level": 460,
    "last_online": "about 2 months ago",
    "born": "2020-10-02",
-   "profile_url": "https://www.rucoyonline.com/characters/Biel%20Apelon"
+   "profile_url": "https://www.rucoyonline.com/characters/Biel%20Apelon",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Lina inverz",
@@ -2719,7 +2914,8 @@
    "level": 460,
    "last_online": "4 months ago",
    "born": "2025-04-30",
-   "profile_url": "https://www.rucoyonline.com/characters/Lina%20Inverz"
+   "profile_url": "https://www.rucoyonline.com/characters/Lina%20Inverz",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Sawtalmawt",
@@ -2728,7 +2924,8 @@
    "level": 460,
    "last_online": "4 months ago",
    "born": "2021-04-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Sawtalmawt"
+   "profile_url": "https://www.rucoyonline.com/characters/Sawtalmawt",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "dreen morning",
@@ -2739,7 +2936,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Sancti%20Mortales",
    "last_online": "1 day ago",
    "born": "2019-05-23",
-   "profile_url": "https://www.rucoyonline.com/characters/Dreen%20Morning"
+   "profile_url": "https://www.rucoyonline.com/characters/Dreen%20Morning",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "holy sexy bow",
@@ -2748,7 +2946,8 @@
    "level": 457,
    "last_online": "29 days ago",
    "born": "2022-08-29",
-   "profile_url": "https://www.rucoyonline.com/characters/Holy%20Sexy%20Bow"
+   "profile_url": "https://www.rucoyonline.com/characters/Holy%20Sexy%20Bow",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Noob Il Vn",
@@ -2759,7 +2958,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Evil%20Never%20Surrenders",
    "last_online": "28 days ago",
    "born": "2022-10-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Noob%20Il%20Vn"
+   "profile_url": "https://www.rucoyonline.com/characters/Noob%20Il%20Vn",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "op pawel op",
@@ -2770,7 +2970,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Meta%20Squad",
    "last_online": "8 days ago",
    "born": "2019-05-03",
-   "profile_url": "https://www.rucoyonline.com/characters/Op%20Pawel%20Op"
+   "profile_url": "https://www.rucoyonline.com/characters/Op%20Pawel%20Op",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "magiczny eull",
@@ -2781,7 +2982,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Drakmor",
    "last_online": "11 days ago",
    "born": "2020-07-30",
-   "profile_url": "https://www.rucoyonline.com/characters/Pixel%20Dmr"
+   "profile_url": "https://www.rucoyonline.com/characters/Pixel%20Dmr",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Tize Gamer Yt",
@@ -2790,7 +2992,8 @@
    "level": 455,
    "last_online": "16 days ago",
    "born": "2022-10-14",
-   "profile_url": "https://www.rucoyonline.com/characters/Tize%20Gamer%20Yt"
+   "profile_url": "https://www.rucoyonline.com/characters/Tize%20Gamer%20Yt",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "markyen",
@@ -2799,7 +3002,8 @@
    "level": 454,
    "last_online": "2 days ago",
    "born": "2020-03-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Markyen"
+   "profile_url": "https://www.rucoyonline.com/characters/Markyen",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "jigsxw",
@@ -2808,7 +3012,8 @@
    "level": 453,
    "last_online": "3 months ago",
    "born": "2017-09-23",
-   "profile_url": "https://www.rucoyonline.com/characters/Jigsxw"
+   "profile_url": "https://www.rucoyonline.com/characters/Jigsxw",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Morbidangelpp",
@@ -2817,9 +3022,10 @@
    "level": 453,
    "guild": "Kingdom Of The Brave",
    "guild_url": "https://www.rucoyonline.com/guild/Kingdom%20Of%20The%20Brave",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 3 hours ago",
    "born": "2023-11-25",
-   "profile_url": "https://www.rucoyonline.com/characters/Morbidangelpp"
+   "profile_url": "https://www.rucoyonline.com/characters/Morbidangelpp",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "umar kg",
@@ -2830,7 +3036,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Dragonborn",
    "last_online": "29 days ago",
    "born": "2024-02-07",
-   "profile_url": "https://www.rucoyonline.com/characters/Umar%20Kg"
+   "profile_url": "https://www.rucoyonline.com/characters/Umar%20Kg",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "uwqi",
@@ -2839,16 +3046,18 @@
    "level": 453,
    "last_online": "27 days ago",
    "born": "2023-03-01",
-   "profile_url": "https://www.rucoyonline.com/characters/Uwqi"
+   "profile_url": "https://www.rucoyonline.com/characters/Uwqi",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "il adrenalin il",
    "found": true,
    "name": "Il Adrenalin Il",
    "level": 451,
-   "last_online": "about 24 hours ago",
+   "last_online": "1 day ago",
    "born": "2021-02-10",
-   "profile_url": "https://www.rucoyonline.com/characters/Il%20Adrenalin%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Il%20Adrenalin%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "kkhoer",
@@ -2857,7 +3066,8 @@
    "level": 451,
    "last_online": "11 days ago",
    "born": "2022-02-05",
-   "profile_url": "https://www.rucoyonline.com/characters/Kkhoer"
+   "profile_url": "https://www.rucoyonline.com/characters/Kkhoer",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "aarush sagar",
@@ -2868,7 +3078,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/The%20Empire%20Of%20Shadows",
    "last_online": "3 days ago",
    "born": "2024-10-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Aarush%20Sagar"
+   "profile_url": "https://www.rucoyonline.com/characters/Aarush%20Sagar",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mythic archer",
@@ -2879,7 +3090,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Kingdom%20Of%20The%20Brave",
    "last_online": "1 day ago",
    "born": "2021-02-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Mythic%20Archer"
+   "profile_url": "https://www.rucoyonline.com/characters/Mythic%20Archer",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "qaqas df",
@@ -2908,7 +3120,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Wizard",
    "last_online": "12 days ago",
    "born": "2017-01-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Regele%20Tenom"
+   "profile_url": "https://www.rucoyonline.com/characters/Regele%20Tenom",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "wng magic demon",
@@ -2933,9 +3146,10 @@
    "level": 449,
    "guild": "Navy Seal",
    "guild_url": "https://www.rucoyonline.com/guild/Navy%20Seal",
-   "last_online": "about 11 hours ago",
+   "last_online": "about 13 hours ago",
    "born": "2021-11-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Xx%20Pi%20Def%20Xx"
+   "profile_url": "https://www.rucoyonline.com/characters/Xx%20Pi%20Def%20Xx",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "fallen bloomer",
@@ -2944,9 +3158,10 @@
    "level": 443,
    "guild": "Thc Four Twenty",
    "guild_url": "https://www.rucoyonline.com/guild/Thc%20Four%20Twenty",
-   "last_online": "about 9 hours ago",
+   "last_online": "about 11 hours ago",
    "born": "2018-06-07",
-   "profile_url": "https://www.rucoyonline.com/characters/Fallen%20Bloomer"
+   "profile_url": "https://www.rucoyonline.com/characters/Fallen%20Bloomer",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "il sany il",
@@ -2971,13 +3186,14 @@
    "level": 443,
    "guild": "Tsunami",
    "guild_url": "https://www.rucoyonline.com/guild/Tsunami",
-   "last_online": "about 1 hour ago",
+   "last_online": "about 2 hours ago",
    "born": "2024-04-18",
    "profile_url": "https://www.rucoyonline.com/characters/Tsn%20Whiteboom",
    "stats": {
     "magic": 592
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "xx glxtch xx",
@@ -3006,7 +3222,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/The%20Empire%20Of%20Shadows",
    "last_online": "17 days ago",
    "born": "2023-10-14",
-   "profile_url": "https://www.rucoyonline.com/characters/Jose%20El%20Vergas"
+   "profile_url": "https://www.rucoyonline.com/characters/Jose%20El%20Vergas",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mhr nexus",
@@ -3015,18 +3232,20 @@
    "level": 437,
    "last_online": "1 day ago",
    "born": "2022-06-06",
-   "profile_url": "https://www.rucoyonline.com/characters/Virtue%20Morganna"
+   "profile_url": "https://www.rucoyonline.com/characters/Virtue%20Morganna",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Anymonus",
-   "name": "Sveet Of Hood",
    "found": true,
-   "profile_url": "https://www.rucoyonline.com/characters/Anymonus",
+   "name": "Sveet Of Hood",
    "level": 436,
    "guild": "S P O L D Z I E L N I A",
    "guild_url": "https://www.rucoyonline.com/guild/S%20P%20O%20L%20D%20Z%20I%20E%20L%20N%20I%20A",
-   "last_online": "1 day ago",
-   "born": "2025-04-05"
+   "last_online": "2 days ago",
+   "born": "2025-04-05",
+   "profile_url": "https://www.rucoyonline.com/characters/Sveet%20Of%20Hood",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Il Tlix Il",
@@ -3037,7 +3256,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Horizon%20Rise",
    "last_online": "about 1 month ago",
    "born": "2023-12-30",
-   "profile_url": "https://www.rucoyonline.com/characters/Il%20Tlix%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Il%20Tlix%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "zakia cuek",
@@ -3046,9 +3266,10 @@
    "level": 430,
    "guild": "Non Player Characters",
    "guild_url": "https://www.rucoyonline.com/guild/Non%20Player%20Characters",
-   "last_online": "about 8 hours ago",
+   "last_online": "about 9 hours ago",
    "born": "2023-03-05",
-   "profile_url": "https://www.rucoyonline.com/characters/Dark%20Blaze%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Dark%20Blaze%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "irvin damian",
@@ -3057,7 +3278,7 @@
    "level": 430,
    "guild": "Los Guardias Reales",
    "guild_url": "https://www.rucoyonline.com/guild/Los%20Guardias%20Reales",
-   "last_online": "about 7 hours ago",
+   "last_online": "about 8 hours ago",
    "born": "2024-11-10",
    "profile_url": "https://www.rucoyonline.com/characters/Irvin%20Damian",
    "stats": {
@@ -3093,16 +3314,18 @@
    "guild_url": "https://www.rucoyonline.com/guild/Dark%20Devils%20Il",
    "last_online": "7 days ago",
    "born": "2020-12-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Low%20Skill%20Stats"
+   "profile_url": "https://www.rucoyonline.com/characters/Low%20Skill%20Stats",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Whisamakak",
-   "name": "Whisamakak",
    "found": true,
-   "profile_url": "https://www.rucoyonline.com/characters/Whisamakak",
+   "name": "Whisamakak",
    "level": 429,
    "last_online": "9 months ago",
-   "born": "2021-05-12"
+   "born": "2021-05-12",
+   "profile_url": "https://www.rucoyonline.com/characters/Whisamakak",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "chopicat",
@@ -3111,7 +3334,8 @@
    "level": 428,
    "last_online": "6 months ago",
    "born": "2024-06-21",
-   "profile_url": "https://www.rucoyonline.com/characters/Chopicat"
+   "profile_url": "https://www.rucoyonline.com/characters/Chopicat",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "sssiiixxx",
@@ -3122,7 +3346,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Prince",
    "last_online": "about 1 month ago",
    "born": "2025-04-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Sssiiixxx"
+   "profile_url": "https://www.rucoyonline.com/characters/Sssiiixxx",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Killer Uwu",
@@ -3131,9 +3356,10 @@
    "level": 425,
    "guild": "Rise Of The Witches",
    "guild_url": "https://www.rucoyonline.com/guild/Rise%20Of%20The%20Witches",
-   "last_online": "about 9 hours ago",
+   "last_online": "about 10 hours ago",
    "born": "2023-04-09",
-   "profile_url": "https://www.rucoyonline.com/characters/Abysmal%20Killer"
+   "profile_url": "https://www.rucoyonline.com/characters/Abysmal%20Killer",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "agent perry pro",
@@ -3142,9 +3368,10 @@
    "level": 424,
    "guild": "Mpgrs",
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
-   "last_online": "44 minutes ago",
+   "last_online": "about 1 hour ago",
    "born": "2020-02-19",
-   "profile_url": "https://www.rucoyonline.com/characters/Agent%20Perry%20Pro"
+   "profile_url": "https://www.rucoyonline.com/characters/Agent%20Perry%20Pro",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "farxodov",
@@ -3155,7 +3382,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
    "last_online": "6 days ago",
    "born": "2023-05-05",
-   "profile_url": "https://www.rucoyonline.com/characters/Farxodov"
+   "profile_url": "https://www.rucoyonline.com/characters/Farxodov",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "ragnarok xl",
@@ -3166,14 +3394,15 @@
    "guild_url": "https://www.rucoyonline.com/guild/Society%20Vl",
    "last_online": "about 2 months ago",
    "born": "2025-08-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Ragnarok%20Xl"
+   "profile_url": "https://www.rucoyonline.com/characters/Ragnarok%20Xl",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "tony hawk tuah",
    "found": true,
    "name": "Tony Hawk Tuah",
    "level": 418,
-   "last_online": "currently online",
+   "last_online": "about 1 hour ago",
    "born": "2018-01-25",
    "profile_url": "https://www.rucoyonline.com/characters/Tony%20Hawk%20Tuah",
    "stats": {
@@ -3193,7 +3422,8 @@
    "guild": "Raiders Of Anatolian",
    "guild_url": "https://www.rucoyonline.com/guild/Raiders%20Of%20Anatolian",
    "last_online": "about 2 months ago",
-   "born": "2021-06-19"
+   "born": "2021-06-19",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Theaaronlv",
@@ -3202,7 +3432,8 @@
    "level": 414,
    "last_online": "6 months ago",
    "born": "2020-07-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Theaaronlv"
+   "profile_url": "https://www.rucoyonline.com/characters/Theaaronlv",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mythxc arus",
@@ -3211,9 +3442,10 @@
    "level": 413,
    "guild": "Baguette Online",
    "guild_url": "https://www.rucoyonline.com/guild/Baguette%20Online",
-   "last_online": "about 11 hours ago",
+   "last_online": "about 13 hours ago",
    "born": "2024-01-01",
-   "profile_url": "https://www.rucoyonline.com/characters/Mythxc%20Arus"
+   "profile_url": "https://www.rucoyonline.com/characters/Mythxc%20Arus",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Xll Supri Xll",
@@ -3224,20 +3456,22 @@
    "guild": "Twilight Notes So Brave",
    "guild_url": "https://www.rucoyonline.com/guild/Twilight%20Notes%20So%20Brave",
    "last_online": "about 8 hours ago",
-   "born": "2024-11-12"
+   "born": "2024-11-12",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "be afraid",
    "found": true,
    "name": "Be Afraid",
    "level": 408,
-   "last_online": "about 2 hours ago",
+   "last_online": "31 minutes ago",
    "born": "2025-12-24",
    "profile_url": "https://www.rucoyonline.com/characters/Be%20Afraid",
    "stats": {
     "melee": 414
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "il just man il",
@@ -3246,9 +3480,10 @@
    "level": 407,
    "guild": "Let Me Cook",
    "guild_url": "https://www.rucoyonline.com/guild/Let%20Me%20Cook",
-   "last_online": "about 8 hours ago",
+   "last_online": "about 9 hours ago",
    "born": "2024-02-22",
-   "profile_url": "https://www.rucoyonline.com/characters/Il%20Just%20Man%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Il%20Just%20Man%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "xl rxyal",
@@ -3257,9 +3492,10 @@
    "level": 407,
    "guild": "L E G A C Y",
    "guild_url": "https://www.rucoyonline.com/guild/L%20E%20G%20A%20C%20Y",
-   "last_online": "about 7 hours ago",
+   "last_online": "about 8 hours ago",
    "born": "2023-08-06",
-   "profile_url": "https://www.rucoyonline.com/characters/Lexury"
+   "profile_url": "https://www.rucoyonline.com/characters/Lexury",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "zenth ltc",
@@ -3270,7 +3506,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
    "last_online": "8 days ago",
    "born": "2023-08-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Zenth%20Ltc"
+   "profile_url": "https://www.rucoyonline.com/characters/Zenth%20Ltc",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "dablik",
@@ -3279,9 +3516,10 @@
    "level": 406,
    "guild": "Night Fury",
    "guild_url": "https://www.rucoyonline.com/guild/Night%20Fury",
-   "last_online": "about 16 hours ago",
+   "last_online": "about 1 hour ago",
    "born": "2020-06-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Dablik"
+   "profile_url": "https://www.rucoyonline.com/characters/Dablik",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Il drakonike il",
@@ -3292,7 +3530,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Hautes%20Terres%20Illusoires",
    "last_online": "about 2 months ago",
    "born": "2017-10-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Index%20Proselyte"
+   "profile_url": "https://www.rucoyonline.com/characters/Index%20Proselyte",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "heko clover",
@@ -3303,7 +3542,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Dragonborn",
    "last_online": "5 days ago",
    "born": "2021-03-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Heko%20Clover"
+   "profile_url": "https://www.rucoyonline.com/characters/Heko%20Clover",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "yami dwmon",
@@ -3314,7 +3554,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Black%20Power%20Skill",
    "last_online": "6 days ago",
    "born": "2020-09-23",
-   "profile_url": "https://www.rucoyonline.com/characters/Yami%20Dwmon"
+   "profile_url": "https://www.rucoyonline.com/characters/Yami%20Dwmon",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "ayane bdjl",
@@ -3323,7 +3564,8 @@
    "level": 401,
    "last_online": "3 days ago",
    "born": "2019-11-15",
-   "profile_url": "https://www.rucoyonline.com/characters/Ayane%20Bdjl"
+   "profile_url": "https://www.rucoyonline.com/characters/Ayane%20Bdjl",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "autoclicker on",
@@ -3348,7 +3590,8 @@
    "level": 400,
    "last_online": "5 months ago",
    "born": "2022-02-09",
-   "profile_url": "https://www.rucoyonline.com/characters/Il%20Safe%20Zone%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Il%20Safe%20Zone%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "lethal vixen",
@@ -3359,7 +3602,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Yakuza",
    "last_online": "20 days ago",
    "born": "2023-01-14",
-   "profile_url": "https://www.rucoyonline.com/characters/Lethal%20Vixen"
+   "profile_url": "https://www.rucoyonline.com/characters/Lethal%20Vixen",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "szymekxx",
@@ -3386,9 +3630,10 @@
    "level": 395,
    "guild": "Mpgrs",
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
-   "last_online": "20 minutes ago",
+   "last_online": "about 2 hours ago",
    "born": "2021-09-30",
-   "profile_url": "https://www.rucoyonline.com/characters/Herobrainh"
+   "profile_url": "https://www.rucoyonline.com/characters/Herobrainh",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "iam give item",
@@ -3397,7 +3642,8 @@
    "level": 395,
    "last_online": "7 days ago",
    "born": "2025-01-05",
-   "profile_url": "https://www.rucoyonline.com/characters/Iam%20Give%20Item"
+   "profile_url": "https://www.rucoyonline.com/characters/Iam%20Give%20Item",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "evil king skill",
@@ -3406,7 +3652,8 @@
    "level": 393,
    "last_online": "2 months ago",
    "born": "2018-11-29",
-   "profile_url": "https://www.rucoyonline.com/characters/Evil%20King%20Skill"
+   "profile_url": "https://www.rucoyonline.com/characters/Evil%20King%20Skill",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "dwulicus",
@@ -3422,7 +3669,8 @@
     "distance": 559,
     "defense": 459
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "temon oscuro",
@@ -3431,18 +3679,20 @@
    "level": 390,
    "guild": "Society Vl",
    "guild_url": "https://www.rucoyonline.com/guild/Society%20Vl",
-   "last_online": "about 10 hours ago",
+   "last_online": "about 11 hours ago",
    "born": "2023-10-12",
-   "profile_url": "https://www.rucoyonline.com/characters/Temon%20Oscuro"
+   "profile_url": "https://www.rucoyonline.com/characters/Temon%20Oscuro",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Diegoaqui",
    "found": true,
    "name": "Diegoaqui",
    "level": 389,
-   "last_online": "15 days ago",
+   "last_online": "16 days ago",
    "born": "2024-09-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Diegoaqui"
+   "profile_url": "https://www.rucoyonline.com/characters/Diegoaqui",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "rufio never",
@@ -3451,7 +3701,8 @@
    "level": 389,
    "last_online": "4 months ago",
    "born": "2022-10-21",
-   "profile_url": "https://www.rucoyonline.com/characters/Jnk%20Killua"
+   "profile_url": "https://www.rucoyonline.com/characters/Jnk%20Killua",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mini xll cruel",
@@ -3460,9 +3711,10 @@
    "level": 389,
    "guild": "Viltrum",
    "guild_url": "https://www.rucoyonline.com/guild/Viltrum",
-   "last_online": "about 16 hours ago",
+   "last_online": "about 19 hours ago",
    "born": "2021-06-11",
-   "profile_url": "https://www.rucoyonline.com/characters/Mini%20Xll%20Cruel"
+   "profile_url": "https://www.rucoyonline.com/characters/Mini%20Xll%20Cruel",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "fallen moranga",
@@ -3489,7 +3741,8 @@
    "level": 387,
    "last_online": "10 months ago",
    "born": "2024-04-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Sz%20Zero%20Two"
+   "profile_url": "https://www.rucoyonline.com/characters/Sz%20Zero%20Two",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mamradanimecz",
@@ -3498,7 +3751,8 @@
    "level": 386,
    "last_online": "4 months ago",
    "born": "2024-04-06",
-   "profile_url": "https://www.rucoyonline.com/characters/Mamradanimecz"
+   "profile_url": "https://www.rucoyonline.com/characters/Mamradanimecz",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mamik kl",
@@ -3507,7 +3761,8 @@
    "level": 385,
    "last_online": "21 days ago",
    "born": "2022-09-29",
-   "profile_url": "https://www.rucoyonline.com/characters/Mamik%20Kl"
+   "profile_url": "https://www.rucoyonline.com/characters/Mamik%20Kl",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Pvp guizada",
@@ -3516,9 +3771,10 @@
    "level": 385,
    "guild": "N V E",
    "guild_url": "https://www.rucoyonline.com/guild/N%20V%20E",
-   "last_online": "about 16 hours ago",
+   "last_online": "about 18 hours ago",
    "born": "2022-06-16",
-   "profile_url": "https://www.rucoyonline.com/characters/Pvp%20Guizada"
+   "profile_url": "https://www.rucoyonline.com/characters/Pvp%20Guizada",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "esnuur",
@@ -3527,9 +3783,10 @@
    "level": 383,
    "guild": "I Grinders I",
    "guild_url": "https://www.rucoyonline.com/guild/I%20Grinders%20I",
-   "last_online": "about 13 hours ago",
+   "last_online": "about 14 hours ago",
    "born": "2025-01-27",
-   "profile_url": "https://www.rucoyonline.com/characters/Esnuur"
+   "profile_url": "https://www.rucoyonline.com/characters/Esnuur",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "the bigfox",
@@ -3554,7 +3811,8 @@
    "level": 381,
    "last_online": "28 days ago",
    "born": "2021-02-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Dewastator%20Dwa"
+   "profile_url": "https://www.rucoyonline.com/characters/Dewastator%20Dwa",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "expert king xll",
@@ -3579,7 +3837,8 @@
    "profile_url": "https://www.rucoyonline.com/characters/Johansicario",
    "level": 381,
    "last_online": "about 1 month ago",
-   "born": "2020-03-03"
+   "born": "2020-03-03",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Shivam Ff",
@@ -3590,7 +3849,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/The%20Ancient%20Sword",
    "last_online": "currently online",
    "born": "2024-05-09",
-   "profile_url": "https://www.rucoyonline.com/characters/Shivam%20Ff"
+   "profile_url": "https://www.rucoyonline.com/characters/Shivam%20Ff",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "lilsealion",
@@ -3599,7 +3859,8 @@
    "level": 379,
    "last_online": "1 day ago",
    "born": "2024-11-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Lilsealion"
+   "profile_url": "https://www.rucoyonline.com/characters/Lilsealion",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Ardacikqp",
@@ -3608,7 +3869,8 @@
    "level": 379,
    "last_online": "about 1 hour ago",
    "born": "2022-01-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Mezgit"
+   "profile_url": "https://www.rucoyonline.com/characters/Mezgit",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "emilo hrd",
@@ -3617,9 +3879,10 @@
    "level": 378,
    "guild": "Il Horde Il",
    "guild_url": "https://www.rucoyonline.com/guild/Il%20Horde%20Il",
-   "last_online": "about 15 hours ago",
+   "last_online": "about 16 hours ago",
    "born": "2018-08-11",
-   "profile_url": "https://www.rucoyonline.com/characters/Emilo%20Hrd"
+   "profile_url": "https://www.rucoyonline.com/characters/Emilo%20Hrd",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Lil angel pro",
@@ -3630,7 +3893,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Requiescat%20In%20Pace",
    "last_online": "3 days ago",
    "born": "2023-05-06",
-   "profile_url": "https://www.rucoyonline.com/characters/Lil%20Angel%20Pro"
+   "profile_url": "https://www.rucoyonline.com/characters/Lil%20Angel%20Pro",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "aylaaufdieeins",
@@ -3639,7 +3903,8 @@
    "level": 376,
    "last_online": "about 2 months ago",
    "born": "2024-07-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Aylaaufdieeins"
+   "profile_url": "https://www.rucoyonline.com/characters/Aylaaufdieeins",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "bobozikko",
@@ -3650,7 +3915,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
    "last_online": "3 days ago",
    "born": "2022-10-01",
-   "profile_url": "https://www.rucoyonline.com/characters/Bobozikko"
+   "profile_url": "https://www.rucoyonline.com/characters/Bobozikko",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "magom merly",
@@ -3659,9 +3925,10 @@
    "level": 376,
    "guild": "Nexarion",
    "guild_url": "https://www.rucoyonline.com/guild/Nexarion",
-   "last_online": "about 1 hour ago",
+   "last_online": "about 3 hours ago",
    "born": "2023-01-16",
-   "profile_url": "https://www.rucoyonline.com/characters/Magom%20Merly"
+   "profile_url": "https://www.rucoyonline.com/characters/Magom%20Merly",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "pro emerald",
@@ -3670,9 +3937,10 @@
    "level": 376,
    "guild": "Volki",
    "guild_url": "https://www.rucoyonline.com/guild/Volki",
-   "last_online": "1 day ago",
+   "last_online": "2 days ago",
    "born": "2024-09-04",
-   "profile_url": "https://www.rucoyonline.com/characters/Pro%20Emerald"
+   "profile_url": "https://www.rucoyonline.com/characters/Pro%20Emerald",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "snd ale",
@@ -3681,9 +3949,10 @@
    "level": 376,
    "guild": "Zodiac Catalyst",
    "guild_url": "https://www.rucoyonline.com/guild/Zodiac%20Catalyst",
-   "last_online": "about 1 hour ago",
+   "last_online": "about 3 hours ago",
    "born": "2024-07-20",
-   "profile_url": "https://www.rucoyonline.com/characters/The%20Lxst%20Shxdow"
+   "profile_url": "https://www.rucoyonline.com/characters/The%20Lxst%20Shxdow",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "trz doner box",
@@ -3692,7 +3961,8 @@
    "level": 375,
    "last_online": "about 1 month ago",
    "born": "2022-01-01",
-   "profile_url": "https://www.rucoyonline.com/characters/Il%20Anabxlic%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Il%20Anabxlic%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mohamad mz",
@@ -3703,7 +3973,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
    "last_online": "3 days ago",
    "born": "2022-11-29",
-   "profile_url": "https://www.rucoyonline.com/characters/Mohamad%20Mz"
+   "profile_url": "https://www.rucoyonline.com/characters/Mohamad%20Mz",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "dragen xz",
@@ -3712,7 +3983,8 @@
    "level": 368,
    "last_online": "6 months ago",
    "born": "2025-02-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Dragen%20Xz"
+   "profile_url": "https://www.rucoyonline.com/characters/Dragen%20Xz",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "hayalet avcisi",
@@ -3721,7 +3993,7 @@
    "level": 366,
    "guild": "One Vs All",
    "guild_url": "https://www.rucoyonline.com/guild/One%20Vs%20All",
-   "last_online": "about 1 hour ago",
+   "last_online": "9 minutes ago",
    "born": "2021-10-02",
    "profile_url": "https://www.rucoyonline.com/characters/Hayalet%20Avcisi",
    "stats": {
@@ -3739,18 +4011,20 @@
    "level": 363,
    "guild": "Uchiha Ichizoku",
    "guild_url": "https://www.rucoyonline.com/guild/Uchiha%20Ichizoku",
-   "last_online": "about 7 hours ago",
+   "last_online": "about 8 hours ago",
    "born": "2026-01-04",
-   "profile_url": "https://www.rucoyonline.com/characters/Itachi%20Makervip"
+   "profile_url": "https://www.rucoyonline.com/characters/Itachi%20Makervip",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "qolb",
    "found": true,
    "name": "Qolb",
    "level": 363,
-   "last_online": "about 6 hours ago",
+   "last_online": "about 1 hour ago",
    "born": "2025-01-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Qolb"
+   "profile_url": "https://www.rucoyonline.com/characters/Qolb",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "kisholoy",
@@ -3761,7 +4035,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Drakon%20The%20Lord",
    "last_online": "8 months ago",
    "born": "2024-01-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Kisholoy"
+   "profile_url": "https://www.rucoyonline.com/characters/Kisholoy",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Remastr",
@@ -3770,7 +4045,8 @@
    "level": 358,
    "last_online": "8 months ago",
    "born": "2025-11-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Remastr"
+   "profile_url": "https://www.rucoyonline.com/characters/Remastr",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "el creppy ben",
@@ -3799,16 +4075,18 @@
    "guild_url": "https://www.rucoyonline.com/guild/Spiritual%20Journey",
    "last_online": "5 days ago",
    "born": "2019-06-29",
-   "profile_url": "https://www.rucoyonline.com/characters/Sj%20Heartgold"
+   "profile_url": "https://www.rucoyonline.com/characters/Sj%20Heartgold",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "uzb gorilla",
    "found": true,
    "name": "Uzb Gorilla",
    "level": 356,
-   "last_online": "about 22 hours ago",
+   "last_online": "about 24 hours ago",
    "born": "2025-02-13",
-   "profile_url": "https://www.rucoyonline.com/characters/Uzb%20Gorilla"
+   "profile_url": "https://www.rucoyonline.com/characters/Uzb%20Gorilla",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "barto koks",
@@ -3819,7 +4097,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Unstoppable",
    "last_online": "19 days ago",
    "born": "2021-12-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Barto%20Koks"
+   "profile_url": "https://www.rucoyonline.com/characters/Barto%20Koks",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "xx phoenix ax",
@@ -3830,7 +4109,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
    "last_online": "6 days ago",
    "born": "2023-10-05",
-   "profile_url": "https://www.rucoyonline.com/characters/Xx%20Phoenix%20Ax"
+   "profile_url": "https://www.rucoyonline.com/characters/Xx%20Phoenix%20Ax",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "il alex farm il",
@@ -3841,7 +4121,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Nevertrulydead",
    "last_online": "2 days ago",
    "born": "2023-01-09",
-   "profile_url": "https://www.rucoyonline.com/characters/Il%20Alex%20Farm%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Il%20Alex%20Farm%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "skkjdnsksj",
@@ -3852,7 +4133,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Demon%20Akademy",
    "last_online": "21 days ago",
    "born": "2020-12-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Skkjdnsksj"
+   "profile_url": "https://www.rucoyonline.com/characters/Skkjdnsksj",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Xl Szczuras Xl",
@@ -3861,20 +4143,22 @@
    "level": 350,
    "guild": "Divine",
    "guild_url": "https://www.rucoyonline.com/guild/Divine",
-   "last_online": "about 2 hours ago",
+   "last_online": "12 minutes ago",
    "born": "2022-10-30",
-   "profile_url": "https://www.rucoyonline.com/characters/Xl%20Szczuras%20Xl"
+   "profile_url": "https://www.rucoyonline.com/characters/Xl%20Szczuras%20Xl",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Adolf Gltler",
-   "name": "Adolf Gltler",
    "found": true,
-   "profile_url": "https://www.rucoyonline.com/characters/Adolf%20Gltler",
+   "name": "Adolf Gltler",
    "level": 349,
    "guild": "The Blood Lust",
    "guild_url": "https://www.rucoyonline.com/guild/The%20Blood%20Lust",
-   "last_online": "9 days ago",
-   "born": "2025-03-21"
+   "last_online": "10 days ago",
+   "born": "2025-03-21",
+   "profile_url": "https://www.rucoyonline.com/characters/Adolf%20Gltler",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "tsiavo",
@@ -3883,9 +4167,10 @@
    "level": 344,
    "guild": "The Malagasy Empire",
    "guild_url": "https://www.rucoyonline.com/guild/The%20Malagasy%20Empire",
-   "last_online": "about 16 hours ago",
+   "last_online": "29 minutes ago",
    "born": "2026-01-15",
-   "profile_url": "https://www.rucoyonline.com/characters/Tsiavo"
+   "profile_url": "https://www.rucoyonline.com/characters/Tsiavo",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "katilimm lannnn",
@@ -3894,7 +4179,8 @@
    "level": 338,
    "last_online": "5 days ago",
    "born": "2023-08-03",
-   "profile_url": "https://www.rucoyonline.com/characters/Katilimm%20Lannnn"
+   "profile_url": "https://www.rucoyonline.com/characters/Katilimm%20Lannnn",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "artemset",
@@ -3905,14 +4191,15 @@
    "guild_url": "https://www.rucoyonline.com/guild/Asmodeus",
    "last_online": "4 days ago",
    "born": "2024-03-23",
-   "profile_url": "https://www.rucoyonline.com/characters/Artemset"
+   "profile_url": "https://www.rucoyonline.com/characters/Artemset",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "sir asrael",
    "found": true,
    "name": "Sir Asrael",
    "level": 333,
-   "last_online": "about 20 hours ago",
+   "last_online": "about 22 hours ago",
    "born": "2024-05-04",
    "profile_url": "https://www.rucoyonline.com/characters/Sir%20Asrael",
    "stats": {
@@ -3930,7 +4217,8 @@
    "level": 325,
    "last_online": "14 days ago",
    "born": "2020-08-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Zipero"
+   "profile_url": "https://www.rucoyonline.com/characters/Zipero",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Magiczinx",
@@ -3939,7 +4227,8 @@
    "level": 324,
    "last_online": "5 days ago",
    "born": "2025-03-23",
-   "profile_url": "https://www.rucoyonline.com/characters/Magiczinx"
+   "profile_url": "https://www.rucoyonline.com/characters/Magiczinx",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "aint akuma",
@@ -3948,7 +4237,8 @@
    "level": 323,
    "last_online": "5 days ago",
    "born": "2024-09-12",
-   "profile_url": "https://www.rucoyonline.com/characters/Aint%20Akuma"
+   "profile_url": "https://www.rucoyonline.com/characters/Aint%20Akuma",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "hong heo",
@@ -3959,7 +4249,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Soaring%20Eagles%20Golden",
    "last_online": "about 1 year ago",
    "born": "2024-09-03",
-   "profile_url": "https://www.rucoyonline.com/characters/Hong%20Heo"
+   "profile_url": "https://www.rucoyonline.com/characters/Hong%20Heo",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "wasioo",
@@ -3968,7 +4259,8 @@
    "level": 318,
    "last_online": "2 months ago",
    "born": "2020-10-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Wasioo"
+   "profile_url": "https://www.rucoyonline.com/characters/Wasioo",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "amandzx",
@@ -3979,7 +4271,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Demons%20Of%20Destruction",
    "last_online": "23 days ago",
    "born": "2025-07-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Yotohimura"
+   "profile_url": "https://www.rucoyonline.com/characters/Yotohimura",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "dragon ded",
@@ -3990,7 +4283,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Brotherhood%20X",
    "last_online": "8 days ago",
    "born": "2024-05-24",
-   "profile_url": "https://www.rucoyonline.com/characters/Dragon%20Ded"
+   "profile_url": "https://www.rucoyonline.com/characters/Dragon%20Ded",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "zeydxpro",
@@ -4017,7 +4311,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Clan%20Di%20Ghiaccio",
    "last_online": "over 1 year ago",
    "born": "2020-06-28",
-   "profile_url": "https://www.rucoyonline.com/characters/Giammaria"
+   "profile_url": "https://www.rucoyonline.com/characters/Giammaria",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "val name",
@@ -4026,7 +4321,8 @@
    "level": 304,
    "last_online": "18 days ago",
    "born": "2024-07-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Val%20Name"
+   "profile_url": "https://www.rucoyonline.com/characters/Val%20Name",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mikiwwb",
@@ -4051,23 +4347,25 @@
    "level": 300,
    "guild": "Overpowered",
    "guild_url": "https://www.rucoyonline.com/guild/Overpowered",
-   "last_online": "about 1 hour ago",
+   "last_online": "about 3 hours ago",
    "born": "2025-11-16",
    "profile_url": "https://www.rucoyonline.com/characters/Carrot%20Is%20Back",
    "stats": {
     "distance": 499,
     "defense": 477
    },
-   "stats_updated": "2026-12-05T00:35:17+00:00"
+   "stats_updated": "2026-12-05T00:35:17+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Osielk",
    "found": true,
    "name": "Osielk",
    "level": 300,
-   "last_online": "about 9 hours ago",
+   "last_online": "about 10 hours ago",
    "born": "2021-12-03",
-   "profile_url": "https://www.rucoyonline.com/characters/Osielk"
+   "profile_url": "https://www.rucoyonline.com/characters/Osielk",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "oydin",
@@ -4092,7 +4390,8 @@
    "level": 298,
    "last_online": "23 days ago",
    "born": "2019-12-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Xzoro%20Og"
+   "profile_url": "https://www.rucoyonline.com/characters/Xzoro%20Og",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "nytrix",
@@ -4117,7 +4416,8 @@
    "level": 290,
    "last_online": "9 months ago",
    "born": "2024-05-22",
-   "profile_url": "https://www.rucoyonline.com/characters/Edgarlc"
+   "profile_url": "https://www.rucoyonline.com/characters/Edgarlc",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Notoxicboyyy",
@@ -4128,7 +4428,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Mpgrs",
    "last_online": "7 days ago",
    "born": "2025-08-24",
-   "profile_url": "https://www.rucoyonline.com/characters/Notoxicboyyy"
+   "profile_url": "https://www.rucoyonline.com/characters/Notoxicboyyy",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "balashov hastel",
@@ -4139,7 +4440,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/Asmodeus",
    "last_online": "currently online",
    "born": "2025-02-22",
-   "profile_url": "https://www.rucoyonline.com/characters/Balashov%20Hastel"
+   "profile_url": "https://www.rucoyonline.com/characters/Balashov%20Hastel",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "il moon archer",
@@ -4166,16 +4468,18 @@
    "guild_url": "https://www.rucoyonline.com/guild/The%20Legendz",
    "last_online": "30 days ago",
    "born": "2024-06-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Maksimchel"
+   "profile_url": "https://www.rucoyonline.com/characters/Maksimchel",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "dziadzia of lvd",
    "found": true,
    "name": "Ave Intruzik",
    "level": 277,
-   "last_online": "about 1 hour ago",
+   "last_online": "24 minutes ago",
    "born": "2025-04-01",
-   "profile_url": "https://www.rucoyonline.com/characters/Ave%20Intruzik"
+   "profile_url": "https://www.rucoyonline.com/characters/Ave%20Intruzik",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Scooter toad",
@@ -4184,9 +4488,10 @@
    "level": 277,
    "guild": "Slacker Elite",
    "guild_url": "https://www.rucoyonline.com/guild/Slacker%20Elite",
-   "last_online": "currently online",
+   "last_online": "22 minutes ago",
    "born": "2023-05-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Scooter%20Toad"
+   "profile_url": "https://www.rucoyonline.com/characters/Scooter%20Toad",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "shadow symbyont",
@@ -4213,9 +4518,10 @@
    "level": 275,
    "guild": "Creation Epic",
    "guild_url": "https://www.rucoyonline.com/guild/Creation%20Epic",
-   "last_online": "23 minutes ago",
+   "last_online": "about 2 hours ago",
    "born": "2025-05-02",
-   "profile_url": "https://www.rucoyonline.com/characters/Farm%20Main"
+   "profile_url": "https://www.rucoyonline.com/characters/Farm%20Main",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Il El Rey Ill",
@@ -4224,7 +4530,8 @@
    "level": 268,
    "last_online": "10 days ago",
    "born": "2024-02-15",
-   "profile_url": "https://www.rucoyonline.com/characters/Il%20El%20Rey%20Ill"
+   "profile_url": "https://www.rucoyonline.com/characters/Il%20El%20Rey%20Ill",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "mystic gr",
@@ -4235,7 +4542,8 @@
    "guild_url": "https://www.rucoyonline.com/guild/No%20Wake",
    "last_online": "6 days ago",
    "born": "2019-04-29",
-   "profile_url": "https://www.rucoyonline.com/characters/Mystic%20Gr"
+   "profile_url": "https://www.rucoyonline.com/characters/Mystic%20Gr",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "cristalgamer",
@@ -4244,7 +4552,8 @@
    "level": 251,
    "last_online": "1 day ago",
    "born": "2026-02-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Cristalgamer"
+   "profile_url": "https://www.rucoyonline.com/characters/Cristalgamer",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "jadam",
@@ -4253,16 +4562,18 @@
    "level": 249,
    "last_online": "22 days ago",
    "born": "2023-02-26",
-   "profile_url": "https://www.rucoyonline.com/characters/Jadam"
+   "profile_url": "https://www.rucoyonline.com/characters/Jadam",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Erggdhg",
-   "name": "Erggdhg",
    "found": true,
-   "profile_url": "https://www.rucoyonline.com/characters/Erggdhg",
+   "name": "Erggdhg",
    "level": 248,
    "last_online": "3 months ago",
-   "born": "2021-06-16"
+   "born": "2021-06-16",
+   "profile_url": "https://www.rucoyonline.com/characters/Erggdhg",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Xxxay",
@@ -4271,7 +4582,8 @@
    "profile_url": "https://www.rucoyonline.com/characters/Xxxay",
    "level": 230,
    "last_online": "about 1 year ago",
-   "born": "2021-11-12"
+   "born": "2021-11-12",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "xx zealot xx",
@@ -4287,7 +4599,8 @@
     "melee": 645,
     "defense": 616
    },
-   "stats_updated": "2026-12-01T13:59:23+00:00"
+   "stats_updated": "2026-12-01T13:59:23+00:00",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "comameucupfv",
@@ -4296,9 +4609,10 @@
    "level": 221,
    "guild": "Little Its Over",
    "guild_url": "https://www.rucoyonline.com/guild/Little%20Its%20Over",
-   "last_online": "1 day ago",
+   "last_online": "2 days ago",
    "born": "2024-09-30",
-   "profile_url": "https://www.rucoyonline.com/characters/New%20Xibiu%20Lizo"
+   "profile_url": "https://www.rucoyonline.com/characters/New%20Xibiu%20Lizo",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "icedark xd",
@@ -4325,9 +4639,10 @@
    "level": 184,
    "guild": "Supreme",
    "guild_url": "https://www.rucoyonline.com/guild/Supreme",
-   "last_online": "about 2 hours ago",
+   "last_online": "about 4 hours ago",
    "born": "2021-07-05",
-   "profile_url": "https://www.rucoyonline.com/characters/Efsanevi%20Lord"
+   "profile_url": "https://www.rucoyonline.com/characters/Efsanevi%20Lord",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "Tym Kola",
@@ -4336,7 +4651,8 @@
    "level": 184,
    "last_online": "about 1 month ago",
    "born": "2025-02-11",
-   "profile_url": "https://www.rucoyonline.com/characters/Tym%20Kola"
+   "profile_url": "https://www.rucoyonline.com/characters/Tym%20Kola",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "tymciolina",
@@ -4361,7 +4677,8 @@
    "level": 155,
    "last_online": "4 months ago",
    "born": "2025-09-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Nvlo"
+   "profile_url": "https://www.rucoyonline.com/characters/Nvlo",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "chicken mage",
@@ -4370,7 +4687,8 @@
    "level": 77,
    "last_online": "9 days ago",
    "born": "2025-07-18",
-   "profile_url": "https://www.rucoyonline.com/characters/Chicken%20Mage"
+   "profile_url": "https://www.rucoyonline.com/characters/Chicken%20Mage",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "akaginu",
@@ -4379,7 +4697,8 @@
    "level": 75,
    "last_online": "5 days ago",
    "born": "2026-05-02",
-   "profile_url": "https://www.rucoyonline.com/characters/Akaginu"
+   "profile_url": "https://www.rucoyonline.com/characters/Akaginu",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "poppakiba",
@@ -4388,7 +4707,8 @@
    "level": 75,
    "last_online": "27 days ago",
    "born": "2024-05-08",
-   "profile_url": "https://www.rucoyonline.com/characters/Poppakiba"
+   "profile_url": "https://www.rucoyonline.com/characters/Poppakiba",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "elder druid il",
@@ -4397,7 +4717,8 @@
    "level": 60,
    "last_online": "over 5 years ago",
    "born": "2021-03-16",
-   "profile_url": "https://www.rucoyonline.com/characters/Elder%20Druid%20Il"
+   "profile_url": "https://www.rucoyonline.com/characters/Elder%20Druid%20Il",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "zarog",
@@ -4406,7 +4727,8 @@
    "level": 7,
    "last_online": "almost 9 years ago",
    "born": "2017-12-20",
-   "profile_url": "https://www.rucoyonline.com/characters/Zarog"
+   "profile_url": "https://www.rucoyonline.com/characters/Zarog",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "gxmbino",
@@ -4415,7 +4737,8 @@
    "level": 4,
    "last_online": "12 months ago",
    "born": "2025-12-17",
-   "profile_url": "https://www.rucoyonline.com/characters/Gxmbino"
+   "profile_url": "https://www.rucoyonline.com/characters/Gxmbino",
+   "stats_note": "highscores could not be loaded, will retry next update"
   },
   {
    "query": "bad mahmut emi",
@@ -4453,39 +4776,18 @@
    "error": "page not recognised"
   },
   {
-   "query": "cxsmos",
-   "name": "cxsmos",
-   "found": false,
-   "profile_url": "https://www.rucoyonline.com/characters/cxsmos",
-   "error": "page not recognised"
-  },
-  {
    "query": "danielecraft",
    "name": "danielecraft",
    "found": false,
    "profile_url": "https://www.rucoyonline.com/characters/danielecraft",
-   "error": "http 429"
+   "error": "page not recognised"
   },
   {
    "query": "Divine Flooo Xl",
    "name": "Divine Flooo Xl",
    "found": false,
    "profile_url": "https://www.rucoyonline.com/characters/Divine%20Flooo%20Xl",
-   "error": "time budget reached"
-  },
-  {
-   "query": "esref tek Il",
-   "name": "esref tek Il",
-   "found": false,
-   "profile_url": "https://www.rucoyonline.com/characters/esref%20tek%20Il",
-   "error": "time budget reached"
-  },
-  {
-   "query": "fallen kuagws",
-   "name": "fallen kuagws",
-   "found": false,
-   "profile_url": "https://www.rucoyonline.com/characters/fallen%20kuagws",
-   "error": "page not recognised"
+   "error": "http 429"
   },
   {
    "query": "farm furry",
@@ -4495,10 +4797,10 @@
    "error": "time budget reached"
   },
   {
-   "query": "gor aress xl",
-   "name": "gor aress xl",
+   "query": "god aress xl",
+   "name": "god aress xl",
    "found": false,
-   "profile_url": "https://www.rucoyonline.com/characters/gor%20aress%20xl",
+   "profile_url": "https://www.rucoyonline.com/characters/god%20aress%20xl",
    "error": "time budget reached"
   },
   {
@@ -4521,13 +4823,6 @@
    "found": false,
    "profile_url": "https://www.rucoyonline.com/characters/insisiblev",
    "error": "page not recognised"
-  },
-  {
-   "query": "Jhvq",
-   "name": "Jhvq",
-   "found": false,
-   "profile_url": "https://www.rucoyonline.com/characters/Jhvq",
-   "error": "http 429"
   },
   {
    "query": "jose el vergas putinmolodec",
@@ -4583,7 +4878,7 @@
    "name": "Snakaiq",
    "found": false,
    "profile_url": "https://www.rucoyonline.com/characters/Snakaiq",
-   "error": "time budget reached"
+   "error": "http 429"
   },
   {
    "query": "xl optimus prime",
