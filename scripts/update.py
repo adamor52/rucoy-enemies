@@ -4,18 +4,21 @@
 - Character page   -> current name, level, guild, last online, birth date.
 - Highscore pages  -> melee / distance / magic / defense.
 
-Highscores only list the top 100, but they can be filtered by "born since"
-month. A player born in September 2016 is on the "since 09/2016" list, which
-only contains players born from then on, so even a mid-level player can be in
-its top 100. We look up exactly that list (and the month before, as a safety
-margin) for each player. Players who are not in any top 100 simply get no
-stats, and those columns stay empty on the site.
+Making it work for EVERY account:
+- Renamed players: the profile page of an old name shows the current name. Once
+  a player has been resolved, the script asks for them by their CURRENT name
+  first on later runs, and links to that name.
+- "Not found" is only used when the site really says the character does not
+  exist. Network problems, rate limits and unexpected pages are retried
+  (several times, slower each round) and are never reported as "not found".
+  If a player still can't be loaded, their previous data is kept.
+- Pages are tried under a few spellings of the name, and a 404 answer that
+  still contains a profile is read like any other page.
+- Anything that still fails is written, with the reason, to
+  data/debug_failures.json so it can be looked at.
 
-Speed and safety:
-- Pages are fetched in parallel (a few at a time, gently rate limited).
-- Every request has a timeout and a limited number of retries.
-- There is a global time budget. If it runs out, the run still finishes and
-  saves what it has, and players it did not reach keep their previous data.
+Speed and safety: parallel but gentle requests, timeouts, retries, and a global
+time budget so a run always finishes and saves what it has.
 """
 import html
 import json
@@ -33,6 +36,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 PLAYERS_TXT = ROOT / "players.txt"
 OUT = ROOT / "data" / "players.json"
+DEBUG = ROOT / "data" / "debug_failures.json"
 
 OFFICIAL = "https://www.rucoyonline.com/characters/"
 GUILD_BASE = "https://www.rucoyonline.com/guild/"
@@ -43,8 +47,10 @@ FIRST_COHORT = (2016, 1)          # earliest "born since" list the site offers
 COHORT_OFFSETS = (0, -1)          # birth month, then the month before it
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; EnemyListBot/1.0)"}
 
-WORKERS = 6                       # parallel requests
-MIN_INTERVAL = 0.25               # seconds between request starts (about 4 per second)
+WORKERS = 6                       # parallel requests in the main pass
+SLOW_WORKERS = 2                  # parallel requests when retrying failures
+RETRY_ROUNDS = 3                  # extra passes over players that failed
+MIN_INTERVAL = 0.25               # seconds between request starts
 TIME_BUDGET = 35 * 60             # stop fetching after this many seconds
 START = time.time()
 
@@ -72,24 +78,24 @@ def throttle():
         time.sleep(wait)
 
 
-def http_get(url):
-    """Returns page text, None for a 404, or 'error' if it could not be fetched."""
+def request_page(url):
+    """GET with retries. Returns {"ok": True, "status", "text", "url"} for a
+    200 or 404 answer, or {"ok": False, "reason"} if nothing usable came back."""
+    reason = "no answer"
     for attempt in range(4):
         if time.time() - START > TIME_BUDGET:
-            return "error"
+            return {"ok": False, "reason": "time budget reached"}
         throttle()
         try:
             r = session().get(url, headers=HEADERS, timeout=(10, 20))
-            if r.status_code == 404:
-                return None
-            if r.status_code == 200:
-                return r.text
-            if r.status_code in (429, 500, 502, 503, 504):
-                time.sleep(5 * (attempt + 1))
-        except requests.RequestException:
-            pass
+            if r.status_code in (200, 404):
+                return {"ok": True, "status": r.status_code, "text": r.text, "url": r.url}
+            reason = f"http {r.status_code}"
+            time.sleep(5 * (attempt + 1))
+        except requests.RequestException as e:
+            reason = type(e).__name__
         time.sleep(1.5 * (attempt + 1))
-    return "error"
+    return {"ok": False, "reason": reason}
 
 
 def read_names():
@@ -111,26 +117,35 @@ def strip_tags(s):
 
 
 def cell(page, label):
-    m = re.search(r"<td>\s*" + label + r"\s*</td>\s*<td>(.*?)</td>", page, re.S)
+    """Value cell next to a label cell, tolerant of attributes, th/td and a colon."""
+    m = re.search(
+        r"<t[dh][^>]*>\s*" + label + r"\s*:?\s*</t[dh]>\s*<t[dh][^>]*>(.*?)</t[dh]>",
+        page, re.S | re.I,
+    )
     return m.group(1) if m else None
 
 
-def fetch_official(name):
-    page = http_get(OFFICIAL + quote(name))
-    if page == "error":
-        return "error"
-    if page is None:
-        return None
-
-    name_cell = cell(page, "Name")
+def parse_profile(page):
+    """Returns the profile info dict, or None if this is not a character page."""
     level_cell = cell(page, "Level")
-    if not name_cell or not level_cell:
+    if not level_cell:
         return None
     level_text = strip_tags(level_cell).replace(",", "")
     if not level_text.isdigit():
         return None
 
-    info = {"name": strip_tags(name_cell), "level": int(level_text)}
+    name = None
+    name_cell = cell(page, "Name")
+    if name_cell:
+        name = strip_tags(name_cell)
+    if not name:
+        h = re.search(r"<h3[^>]*>\s*([^<]+)", page)   # heading text before any label
+        if h:
+            name = strip_tags(h.group(1))
+    if not name:
+        return None
+
+    info = {"name": name, "level": int(level_text)}
 
     guild_cell = cell(page, "Guild")
     if guild_cell:
@@ -153,6 +168,43 @@ def fetch_official(name):
     return info
 
 
+_RANK = {"ok": 3, "parse": 2, "error": 1, "notfound": 0}
+
+
+def fetch_profile(candidates):
+    """Tries each spelling in turn. Returns {"state": ok|notfound|parse|error, ...}."""
+    best = {"state": "error", "reason": "no attempt"}
+    for cand in candidates:
+        res = request_page(OFFICIAL + quote(cand))
+        if not res["ok"]:
+            cur = {"state": "error", "reason": res["reason"]}
+        else:
+            info = parse_profile(res["text"])
+            if info:
+                return {"state": "ok", "info": info}
+            if res["status"] == 404:
+                cur = {"state": "notfound", "reason": "http 404", "tried": cand}
+            else:
+                cur = {
+                    "state": "parse",
+                    "reason": "page not recognised",
+                    "tried": cand,
+                    "snippet": strip_tags(res["text"])[:300],
+                }
+        if _RANK[cur["state"]] > _RANK[best["state"]] or best["reason"] == "no attempt":
+            best = cur
+    return best
+
+
+def candidates_for(name, current_name=None):
+    """Spellings to try: the name resolved last time, as typed, Title Case."""
+    out = []
+    for c in (current_name, name, name.title()):
+        if c and c not in out:
+            out.append(c)
+    return out
+
+
 def parse_highscore(page):
     """Returns {lowercase name: value} for one highscore page."""
     result = {}
@@ -169,10 +221,10 @@ def parse_highscore(page):
 
 def fetch_highscore(key):
     skill, year, month = key
-    page = http_get(HIGHSCORE.format(skill=skill, year=year, month=month))
-    if page in (None, "error"):
+    res = request_page(HIGHSCORE.format(skill=skill, year=year, month=month))
+    if not res["ok"] or res["status"] != 200:
         return None
-    return parse_highscore(page)
+    return parse_highscore(res["text"])
 
 
 def cohorts_for(born_iso):
@@ -190,7 +242,7 @@ def cohorts_for(born_iso):
     return out
 
 
-def run_parallel(label, func, items):
+def run_parallel(label, func, items, workers=WORKERS):
     """Runs func over items in parallel and logs progress. Keeps the order."""
     total = len(items)
     done = [0]
@@ -204,7 +256,7 @@ def run_parallel(label, func, items):
                 log(f"  {label}: {done[0]}/{total}  ({int(time.time() - START)}s)")
         return result
 
-    with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+    with ThreadPoolExecutor(max_workers=workers) as ex:
         return list(ex.map(wrapped, items))
 
 
@@ -222,29 +274,45 @@ def main():
 
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
-    # 1) Official profile pages
-    log("Fetching profiles...")
-    infos = run_parallel("profiles", fetch_official, names)
-
-    records = []
-    for name, info in zip(names, infos):
+    # 1) Official profile pages (current name from last time is tried first)
+    def lookup(name):
         old = previous.get(name.lower(), {})
-        rec = {
-            "query": name,
-            "name": name,
-            "found": False,
-            "profile_url": OFFICIAL + quote(name),
-        }
-        if isinstance(info, dict):
-            rec.update(info)
-            rec["found"] = True
-        elif info == "error" and old:
-            rec = old  # could not fetch right now: keep what we knew
+        return fetch_profile(candidates_for(name, old.get("name") if old.get("found") else None))
+
+    log("Fetching profiles...")
+    results = run_parallel("profiles", lookup, names)
+
+    # 2) Retry everything that did not come back clean, slower each round
+    for round_no in range(1, RETRY_ROUNDS + 1):
+        todo = [i for i, r in enumerate(results) if r["state"] != "ok"]
+        if not todo or time.time() - START > TIME_BUDGET:
+            break
+        log(f"Retry round {round_no}: {len(todo)} players")
+        time.sleep(10 * round_no)
+        retried = run_parallel(f"retry {round_no}", lookup, [names[i] for i in todo], SLOW_WORKERS)
+        for i, r in zip(todo, retried):
+            results[i] = r
+
+    records, failures = [], []
+    for name, res in zip(names, results):
+        old = previous.get(name.lower(), {})
+        if res["state"] == "ok":
+            info = res["info"]
+            rec = {"query": name, "found": True, **info,
+                   "profile_url": OFFICIAL + quote(info["name"])}
+        else:
+            failures.append({"query": name, **res})
+            if old.get("found"):
+                rec = dict(old)          # could not refresh: keep what we knew
+            else:
+                rec = {"query": name, "name": name, "found": False,
+                       "profile_url": OFFICIAL + quote(name)}
+                rec["error"] = "not found" if res["state"] == "notfound" else res["reason"]
+        rec.pop("stats_url", None)
         records.append(rec)
 
-    # 2) Highscore pages needed for these players (each page fetched once)
-    wanted = []
-    seen = set()
+    # 3) Highscore pages needed for these players (each page fetched once)
+    wanted, seen = [], set()
     for rec in records:
         if not rec.get("found"):
             continue
@@ -257,7 +325,7 @@ def main():
     log(f"Fetching {len(wanted)} highscore pages...")
     tables = dict(zip(wanted, run_parallel("highscores", fetch_highscore, wanted)))
 
-    # 3) Match players against the highscore tables
+    # 4) Match players against the highscore tables
     for rec in records:
         if not rec.get("found"):
             continue
@@ -272,7 +340,6 @@ def main():
                     stats[skill] = table[rec["name"].lower()]
         merged = dict(old.get("stats", {}))   # keep older values for skills not seen now
         merged.update(stats)
-        rec.pop("stats_url", None)
         if merged:
             rec["stats"] = merged
             rec["stats_updated"] = now if stats else old.get("stats_updated")
@@ -295,9 +362,15 @@ def main():
         json.dumps({"updated": now, "count": len(unique), "players": unique}, indent=1, ensure_ascii=False),
         encoding="utf-8",
     )
+    if failures:
+        DEBUG.write_text(json.dumps(failures, indent=1, ensure_ascii=False), encoding="utf-8")
+    elif DEBUG.exists():
+        DEBUG.unlink()
+
     with_stats = sum(1 for r in unique if r.get("stats"))
     missing = sum(1 for r in unique if not r.get("found"))
-    log(f"Done in {int(time.time() - START)}s: {len(unique)} players, {with_stats} with stats, {missing} not found.")
+    log(f"Done in {int(time.time() - START)}s: {len(unique)} players, {with_stats} with stats, "
+        f"{missing} not found, {len(failures)} could not be refreshed.")
     if time.time() - START > TIME_BUDGET:
         log("Time budget reached: some players kept their previous data.")
 
